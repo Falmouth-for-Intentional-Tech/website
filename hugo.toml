@@ -13,6 +13,7 @@ enableRobotsTXT = true
   location = "Falmouth, MA"
   footerBlurb = "Falmouth families working toward healthier, more intentional tech use for our kids."
   email    = "hello@falmouthfit.org"   # group contact email (Cloudflare Email Routing)
+  googleAnalytics = "G-7B1N8H5SQ9"   # Google Analytics 4 Measurement ID, e.g. "G-ABC123XYZ"; "" turns it off
 
   # Every "Join" button on the site uses signupURL, so switching
   # platforms (Four Norms <-> Schools Beyond Screens) is a one-line change.

@@ -161,3 +161,9 @@ test('welcome: a Resend failure does not break the sign-up', async () => {
   const res2 = await worker.fetch(post(good), WENV);
   assert.equal(res2.status, 201);
 });
+
+test('ZIP+4 is trimmed to 5 digits for Four Norms', () => {
+  const { payload, errors } = buildPayload({ first_name: 'A', email: 'a@b.co', zip_code: '02540-1234' });
+  assert.deepEqual(errors, []);
+  assert.deepEqual(payload.supporter.address_attributes, { zip_code: '02540' });
+});

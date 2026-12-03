@@ -148,7 +148,8 @@ export function buildPayload(body) {
 
   const supporter = { email, first_name: first };
   if (last) supporter.last_name = last;
-  if (zip) supporter.address_attributes = { zip_code: zip };
+  // Four Norms only accepts 5-digit ZIPs, so send just the first 5 of a ZIP+4.
+  if (zip) supporter.address_attributes = { zip_code: zip.slice(0, 5) };
 
   return { payload: { send_invite: sendInvite, supporter }, errors };
 }

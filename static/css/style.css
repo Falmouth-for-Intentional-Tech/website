@@ -204,6 +204,7 @@ section[id] { scroll-margin-top: 1rem; }
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin: 1.2rem 0 1.5rem; }
 .grid-3 { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
 .box { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.1rem 1.2rem; }
+.box-narrow { max-width: 640px; }
 .box > :last-child { margin-bottom: 0; }
 .box h3 { margin: 0 0 .5rem; font-size: 1.08rem; }
 .box ul { padding-left: 1.1rem; margin: .4rem 0 0; }

@@ -1,5 +1,5 @@
 {{ define "banner" }}
-{{ with site.Data.home.banner }}{{ if .image }}
+{{ with hugo.Data.home.banner }}{{ if .image }}
 <figure class="banner">
   <img src="{{ .image | relURL }}" alt="{{ .alt }}" width="1800" height="1200" fetchpriority="high">
   {{ with .credit }}<figcaption>{{ . | safeHTML }}</figcaption>{{ end }}
@@ -8,7 +8,7 @@
 {{ end }}
 
 {{ define "main" }}
-{{ $h := site.Data.home }}
+{{ $h := hugo.Data.home }}
 
 <section class="hero">
   <p class="eyebrow">{{ $h.hero.eyebrow }}</p>
@@ -23,7 +23,7 @@
 <section class="band band-tint">
   <div class="split">
     {{ $count := 0 }}
-    {{ with site.Data.fournorms }}{{ $fn := . }}{{ range $h.stat.count_fields }}{{ $count = add $count (index $fn . | default 0) }}{{ end }}{{ end }}
+    {{ with hugo.Data.fournorms }}{{ $fn := . }}{{ range $h.stat.count_fields }}{{ $count = add $count (index $fn . | default 0) }}{{ end }}{{ end }}
     <div class="stat">
       {{ if ge $count ($h.stat.minimum | default 0) }}{{ if gt $count 0 }}
       <span class="stat-number">{{ lang.FormatNumber 0 $count }}</span>

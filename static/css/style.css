@@ -168,6 +168,7 @@ section[id] { scroll-margin-top: 1rem; }
 .signup input:focus { outline: 2px solid var(--accent); outline-offset: 1px; border-color: var(--accent); }
 .signup input[aria-invalid=true] { border-color: #c0504d; background: #fdf3f2; }
 .signup .req { color: #c0504d; }
+.signup-what { margin: 1.2rem 0 .8rem; }
 .signup-choice { border: none; padding: 0; margin: 1.2rem 0 .8rem; }
 .signup-choice legend { font-weight: 600; margin-bottom: .4rem; }
 .signup .choice { flex-direction: row; align-items: flex-start; gap: .6rem; font-weight: 400; padding: .55rem .7rem; border: 1px solid var(--line); border-radius: 8px; margin-bottom: .5rem; cursor: pointer; }

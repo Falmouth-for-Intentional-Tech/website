@@ -23,6 +23,10 @@ enableRobotsTXT = true
   # While empty, Join buttons go to the Four Norms form instead of the on-site /join/ page.
   signupEndpoint = "https://falmouth-for-intentional-tech-signup.harriet-xander.workers.dev/api/supporters"
   signupLabel   = "Join Falmouth for Intentional Tech"
+  # true: the Join form offers "Become a member" (Four Norms emails an account invite) or "Just send me updates".
+  # false: everyone who signs up is added as a supporter (updates only, no invite email), and the
+  # "Just send me updates" buttons are hidden. Turned off Dec 2026 while invite emails were having problems.
+  memberInvites = false
   petitionURL   = ""                 # optional: leave "" to hide the petition button
   petitionLabel = "Sign the petition"
 

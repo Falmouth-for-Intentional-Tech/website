@@ -19,6 +19,7 @@
     </label>
   </div>
 
+  {{ if site.Params.memberInvites }}
   <fieldset class="signup-choice">
     <legend>How would you like to join?</legend>
     <label class="choice"><input type="radio" name="send_invite" value="true" checked>
@@ -28,6 +29,10 @@
       <span><strong>Just send me updates</strong><br>
       No account to set up. You'll get occasional emails about meetings, events and news, written by us, the Falmouth parents who run the group. They're sent through Four Norms, so they may come from a Four Norms address.</span></label>
   </fieldset>
+  {{ else }}
+  <input type="hidden" name="send_invite" value="false">
+  <p class="signup-what">You'll get occasional emails about meetings, events and news from us, the Falmouth parents who run the group.</p>
+  {{ end }}
 
   {{/* Honeypot: hidden from people, bots fill it in */}}
   <div class="hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
@@ -35,7 +40,7 @@
   <div class="signup-msg" role="status" aria-live="polite" hidden></div>
 
   <button class="btn" type="submit"><span class="btn-label">Join Falmouth for Intentional Tech</span><span class="spinner" aria-hidden="true"></span></button>
-  <p class="muted small">Either way, your name and email go on our list on Four Norms. We'll never share your information.</p>
+  <p class="muted small">{{ if site.Params.memberInvites }}Either way, your name and email go on our list on Four Norms. {{ end }}We'll never share your information.</p>
 </form>
 
 <div id="fn-signup-success" class="card signup-success" hidden tabindex="-1">

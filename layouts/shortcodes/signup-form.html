@@ -22,9 +22,11 @@
   <fieldset class="signup-choice">
     <legend>How would you like to join?</legend>
     <label class="choice"><input type="radio" name="send_invite" value="true" checked>
-      <span><strong>Become a member</strong>: we'll email you an invite to create your Four Norms account (RSVP to events, sign pledges, see the group).</span></label>
+      <span><strong>Become a member</strong><br>
+      You'll get an email from Four Norms inviting you to set up a free account. With it you can RSVP to events, sign our letters and petitions, and follow what the group is doing. You'll also get our email updates.</span></label>
     <label class="choice"><input type="radio" name="send_invite" value="false">
-      <span><strong>Just send me updates</strong>: occasional emails about meetings and news.</span></label>
+      <span><strong>Just send me updates</strong><br>
+      No account to set up. You'll get occasional emails about meetings, events and news, written by us, the Falmouth parents who run the group. They're sent through Four Norms, so they may come from a Four Norms address.</span></label>
   </fieldset>
 
   {{/* Honeypot: hidden from people, bots fill it in */}}
@@ -33,7 +35,7 @@
   <div class="signup-msg" role="status" aria-live="polite" hidden></div>
 
   <button class="btn" type="submit"><span class="btn-label">Join Falmouth for Intentional Tech</span><span class="spinner" aria-hidden="true"></span></button>
-  <p class="muted small">We use Four Norms, a free organizing platform for parent groups, to keep our member list. We'll never share your information.</p>
+  <p class="muted small">Either way, your name and email go on our list on Four Norms. We'll never share your information.</p>
 </form>
 
 <div id="fn-signup-success" class="card signup-success" hidden tabindex="-1">

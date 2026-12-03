@@ -51,17 +51,42 @@ API key or avoid CORS. A Cloudflare Worker is a tiny free server that does just 
    `signupEndpoint = "https://falmouth-for-intentional-tech-signup.<you>.workers.dev/api/supporters"`
    and push. All Join buttons then go to the on-site `/join/` form.
 
+## Welcome email (Resend)
+
+After Four Norms accepts a sign-up, the Worker emails the person a short welcome from
+hello@falmouthfit.org, using their first name. The wording is in `src/welcome.js`.
+Nothing is sent until the `RESEND_API_KEY` secret is set, and a failed welcome email never
+blocks a sign-up. People Four Norms rejects (for example, already on the list) get no email.
+
+One-time setup:
+1. Create a free account at https://resend.com (3,000 emails/month, 100/day).
+2. In Resend, go to **Domains → Add domain**, enter `falmouthfit.org`, and add the DNS
+   records it lists (DKIM, plus SPF and MX for its `send` subdomain) wherever falmouthfit.org's
+   DNS is managed. They don't touch the website or the existing hello@ mailbox. Wait for
+   Resend to show the domain as **Verified**.
+3. In Resend, go to **API Keys → Create API key**, with **Sending access** for falmouthfit.org only.
+4. From this `worker/` folder, store it (paste when prompted; it's never written to a file):
+   ```bash
+   npx wrangler secret put RESEND_API_KEY
+   npx wrangler deploy
+   ```
+5. Check `/api/health` shows `"welcome":true`, then sign up on /join/ with your own email.
+
+To change the wording, edit `src/welcome.js` and run `npx wrangler deploy`.
+To turn it off, run `npx wrangler secret delete RESEND_API_KEY`.
+
 ## Testing
 
 **Automated (no key needed, Four Norms mocked):**
 ```bash
-npm test          # 14 tests: payload shape, validation, honeypot, 422 passthrough, 502/500, CORS, key never leaked
+npm test          # 19 tests: payload shape, validation, honeypot, 422 passthrough, 502/500, CORS, key never leaked
 ```
 
 **Health check after deploying:**
 ```bash
 curl https://falmouth-for-intentional-tech-signup.<you>.workers.dev/api/health
-# {"ok":true,"group":"falmouth-for-intentional-tech","configured":true}   <- configured:false means the secret isn't set
+# {"ok":true,"group":"falmouth-for-intentional-tech","configured":true,"welcome":true}
+# configured:false = FOUR_NORMS_API_KEY isn't set; welcome:false = RESEND_API_KEY isn't set
 ```
 
 **Local, against the real API:**

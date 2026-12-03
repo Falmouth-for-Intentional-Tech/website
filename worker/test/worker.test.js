@@ -106,3 +106,58 @@ test('API key never appears in any response body', async () => {
     assert.ok(!txt.includes('test-key'));
   }
 });
+
+// ---- welcome email (Resend) -----------------------------------------------
+const WENV = { ...ENV, RESEND_API_KEY: 're_test', WELCOME_FROM: 'Group <hello@site.example>', WELCOME_REPLY_TO: 'hello@site.example' };
+const okOrResend = (url) => String(url).includes('resend.com')
+  ? new Response(JSON.stringify({ id: 'x' }), { status: 200 })
+  : new Response(JSON.stringify({ status: 'success', message: 'Supporter Added' }), { status: 201 });
+
+test('welcome: sends a Resend email with the first name after a successful sign-up', async () => {
+  mockFetch(okOrResend);
+  const res = await worker.fetch(post({ ...good, first_name: 'Jane <b>' }), WENV);
+  assert.equal(res.status, 201);
+  assert.equal(calls.length, 2);
+  assert.equal(calls[1].url, 'https://api.resend.com/emails');
+  assert.equal(calls[1].init.headers.Authorization, 'Bearer re_test');
+  const msg = JSON.parse(calls[1].init.body);
+  assert.deepEqual(msg.to, ['jane@example.com']);
+  assert.equal(msg.from, 'Group <hello@site.example>');
+  assert.equal(msg.reply_to, 'hello@site.example');
+  assert.match(msg.text, /^Hi Jane <b>,/);
+  assert.match(msg.html, /Hi Jane &lt;b&gt;,/);
+});
+
+test('welcome: uses waitUntil when the runtime provides it', async () => {
+  mockFetch(okOrResend);
+  const waits = [];
+  const res = await worker.fetch(post(good), WENV, { waitUntil: (p) => waits.push(p) });
+  assert.equal(res.status, 201);
+  assert.equal(waits.length, 1);
+  await waits[0];
+  assert.equal(calls.length, 2);
+});
+
+test('welcome: no key, no email', async () => {
+  const res = await worker.fetch(post(good), ENV);
+  assert.equal(res.status, 201);
+  assert.equal(calls.length, 1);
+});
+
+test('welcome: not sent when Four Norms rejects the sign-up', async () => {
+  mockFetch(() => new Response(JSON.stringify({ errors: ['Email has already been taken'] }), { status: 422 }));
+  const res = await worker.fetch(post(good), WENV);
+  assert.equal(res.status, 422);
+  assert.equal(calls.length, 1);
+});
+
+test('welcome: a Resend failure does not break the sign-up', async () => {
+  mockFetch((url) => String(url).includes('resend.com')
+    ? new Response('{"message":"domain not verified for a@b.com"}', { status: 403 })
+    : new Response('{"status":"success"}', { status: 201 }));
+  const res = await worker.fetch(post(good), WENV);
+  assert.equal(res.status, 201);
+  mockFetch(async (url) => { if (String(url).includes('resend.com')) throw new Error('network'); return new Response('{"status":"success"}', { status: 201 }); });
+  const res2 = await worker.fetch(post(good), WENV);
+  assert.equal(res2.status, 201);
+});

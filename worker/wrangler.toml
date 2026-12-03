@@ -8,6 +8,10 @@ preview_urls = false    # no extra per-version preview URLs
 FOUR_NORMS_GROUP_SLUG = "falmouth-for-intentional-tech"
 # Comma-separated origins allowed to submit the form. Add your custom domain when you have one.
 ALLOWED_ORIGINS = "https://falmouthfit.org,https://www.falmouthfit.org,http://localhost:1313,https://falmouthfit-org.translate.goog"
+# Welcome email via Resend (wording in src/welcome.js). Sends only once the RESEND_API_KEY secret is set:
+#   npx wrangler secret put RESEND_API_KEY
+WELCOME_FROM = "Falmouth for Intentional Tech <hello@falmouthfit.org>"
+WELCOME_REPLY_TO = "hello@falmouthfit.org"
 
 # The API key is NOT stored here. Set it as an encrypted secret:
 #   npx wrangler secret put FOUR_NORMS_API_KEY

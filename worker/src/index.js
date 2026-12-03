@@ -11,7 +11,10 @@
  *   FOUR_NORMS_GROUP_SLUG  var      e.g. "falmouth-for-intentional-tech"
  *   ALLOWED_ORIGINS        var      comma-separated list of site origins allowed to call this
  *   FOUR_NORMS_API_BASE    var      optional, defaults to https://www.fournorms.com/api/v1
+ *   RESEND_API_KEY, WELCOME_FROM, WELCOME_REPLY_TO   optional welcome email, see src/welcome.js
  */
+
+import { sendWelcome } from './welcome.js';
 
 const DEFAULT_API_BASE = 'https://www.fournorms.com/api/v1';
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -19,7 +22,7 @@ const ZIP_RE = /^\d{5}(-\d{4})?$/;
 const MAX_LEN = 100;
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const url = new URL(request.url);
     const origin = request.headers.get('Origin') || '';
     const cors = corsHeaders(origin, env);
@@ -29,7 +32,7 @@ export default {
     }
 
     if (url.pathname === '/api/health') {
-      return json({ ok: true, group: env.FOUR_NORMS_GROUP_SLUG || null, configured: Boolean(env.FOUR_NORMS_API_KEY) }, 200, cors);
+      return json({ ok: true, group: env.FOUR_NORMS_GROUP_SLUG || null, configured: Boolean(env.FOUR_NORMS_API_KEY), welcome: Boolean(env.RESEND_API_KEY && env.WELCOME_FROM) }, 200, cors);
     }
 
     if (url.pathname !== '/api/supporters') {
@@ -96,6 +99,12 @@ export default {
     }));
 
     if (upstream.ok) {
+      // Welcome email (only if RESEND_API_KEY is set). Sent after the response so it never
+      // slows down or breaks the sign-up.
+      const welcome = sendWelcome(env, { first: payload.supporter.first_name, email: payload.supporter.email });
+      if (ctx && typeof ctx.waitUntil === 'function') ctx.waitUntil(welcome);
+      else await welcome;
+
       // Success: return Four Norms' JSON unchanged, e.g. {"status":"success","message":"Supporter Added"}.
       // POST responses are never cacheable, so no-store rather than a public max-age.
       return new Response(text || JSON.stringify({ status: 'success' }), {

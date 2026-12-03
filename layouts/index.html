@@ -1,7 +1,7 @@
 {{ define "banner" }}
 {{ with hugo.Data.home.banner }}{{ if .image }}
 <figure class="banner">
-  <img src="{{ .image | relURL }}" alt="{{ .alt }}" width="1800" height="1200" fetchpriority="high">
+  <img src="{{ .image | relURL }}" alt="{{ .alt }}" width="1500" height="1125"{{ with .focus }} style="object-position: {{ . | safeCSS }}"{{ end }} fetchpriority="high">
   {{ with .credit }}<figcaption>{{ . | safeHTML }}</figcaption>{{ end }}
 </figure>
 {{ end }}{{ end }}

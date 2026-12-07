@@ -16,7 +16,7 @@ hero:
   eyebrow: "Falmouth, MA"
   heading: "Room to grow up."          # TODO: your slogan
   text: >-
-    We're Falmouth families who want our kids to have more time to play, think and talk to each other, at school and at home. Technology has a place in school. We would just like it to be a smaller and more purposeful one.
+    We're Falmouth families who want our kids to have more time to play, think and talk to each other, at school and at home. We believe kids learn best from great teachers, not screens. Technology has a place in school. We would just like it to be a smaller and more purposeful one.
 
   # Secondary button next to "Join". Leave url "" to hide it.
   secondary_label: "Just send me updates"
@@ -84,8 +84,8 @@ goals:
   cards:
     - title: "Know what the research says"
       text: "Short, plain summaries of the studies, so families can decide for themselves."
-    - title: "Better school policies"
-      text: "Working with teachers and the district on when classrooms use devices, and on clear phone rules."
+    - title: "Teachers before tech"
+      text: "Teachers know our kids best. We want to back them up, and work with them and the district on when classrooms use devices and on clear phone rules."
     - title: "More time offline, together"
       text: "Get-togethers and shared family agreements. Saying no to screens is easier when other families are saying it too."
 
@@ -95,7 +95,7 @@ learn:
   cards:
     - eyebrow: "Classroom Tech"
       title: "What we're asking Falmouth schools to change"
-      text: "What we'd like to see change, and how it compares with what the district does now."
+      text: "More teacher time and less screen time in class, and how that compares with what the district does now."
       page: "/classroom-tech"
       label: "See our asks"
     - eyebrow: "The Evidence"
@@ -106,4 +106,4 @@ learn:
 
 closing:
   heading: "You don't have to figure this out alone."
-  text: "Join and we'll let you know about meetings, events and ways to pitch in."
+  text: "Join and we'll let you know about meetings, events and ways to pitch in. Teachers and school staff are welcome too."

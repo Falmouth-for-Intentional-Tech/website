@@ -2,7 +2,7 @@
 title: The Evidence
 description: The research on screens in the classroom, and what other school districts are doing about it.
 eyebrow: "Why it matters"
-lede: "The research and real-world examples behind [what we're asking Falmouth to change](/classroom-tech/)."
+lede: "The research and real-world examples behind [what we're asking Falmouth schools for](/#goals)."
 ---
 
 ## Watch: a neuroscientist's testimony to the U.S. Senate
@@ -40,6 +40,29 @@ Families differ in how closely they can supervise home use, so unrestricted take
 {{< /box >}}
 {{< /grid >}}
 
+## Who's affected most
+
+Across several studies, one pattern repeats: when learning moves onto screens, students with the least support at home tend to lose the most. That matters in Falmouth, where more than half of students (51%) are "high needs" and more than a third (36%) are low-income ([Massachusetts DESE school profiles, 2025–26](https://profiles.doe.mass.edu/profiles/student.aspx?orgcode=00960000&orgtypecode=5&leftNavId=305)).
+
+{{< grid cols="2" >}}
+{{< box num="1" title="Home computers lowered scores most for disadvantaged students" >}}
+In North Carolina, students in grades 5–8 who got a home computer or broadband saw small, lasting drops in math and reading scores. The drops were concentrated among disadvantaged students, and students did better in homes with more parental supervision. ([Vigdor, Ladd & Martinez, 2014](https://nber.org/papers/w16078))
+{{< /box >}}
+{{< box num="2" title="Free computers lowered grades for low-income students" >}}
+Romania gave computer vouchers to about 35,000 low-income students. Their computer skills improved, but their grades in math, English and Romanian fell. Family rules about homework time softened the drop. ([Malamud & Pop-Eleches, 2011](https://www.nber.org/papers/w15814))
+{{< /box >}}
+{{< box num="3" title="Online courses hurt struggling students most" >}}
+Students in online sections did substantially worse than students in the same courses taught in person, and the gap was largest for students with lower prior grades. Most of this research is in college courses. ([Bettinger & Loeb, 2017](https://www.brookings.edu/research/promises-and-pitfalls-of-online-education/))
+{{< /box >}}
+{{< box num="4" title="Lower-income kids already have more screen time" >}}
+Tweens and teens in lower-income homes average 9 hours 19 minutes of entertainment screen time a day, compared with 7 hours 16 minutes in higher-income homes, not counting school. Time on school devices adds to an already higher total. ([Common Sense Media, 2021](https://www.commonsensemedia.org/articles/tweens-teens-and-screens-what-our-new-research-uncovers))
+{{< /box >}}
+{{< /grid >}}
+
+{{< box class="tint" >}}
+**What this means for Falmouth:** The research points the same way: screen-heavy learning helps disadvantaged students less, and can harm them more. Students with the most needs benefit most from time with teachers.
+{{< /box >}}
+
 ## What other districts are doing
 
 ### The bigger picture
@@ -52,8 +75,6 @@ The state Senate (38–2, July 2025) and House (129–25, April 2026) have both 
 New York City and Los Angeles have paused student use of AI ([K-12 Dive](https://www.k12dive.com/news/a-summer-of-ai-bans-in-schools/829862/)). Turning Life On is asking for the same pause in every Massachusetts school, and has a [petition](https://www.fournorms.com/campaigns/massachusetts-hq-pause-ai-in-all-massachusetts-schools) you can sign.
 {{< /box >}}
 {{< /grid >}}
-
-For more, see Turning Life On's [Learn page](https://www.turninglifeon.org/learn.html).
 
 ### District examples
 
@@ -72,6 +93,8 @@ Parents organized by Schools Beyond Screens are [petitioning the Boston School C
 {{< /box >}}
 {{< /grid >}}
 
-<p class="next"><a href="{{< relref "classroom-tech.md" >}}">← Back to what we're asking for in Falmouth</a></p>
+For more research and resources, see Turning Life On's [Learn page](https://www.turninglifeon.org/learn.html).
+
+<p class="next"><a href="{{< relref "classroom-tech.md" >}}">← Back to Classroom Tech</a></p>
 
 <p class="note">Have a good source we should add? Email us at {{< email >}}.</p>

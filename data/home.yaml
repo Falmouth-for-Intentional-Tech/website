@@ -81,23 +81,41 @@ data:
 
 goals:
   heading: "What we're working toward"
-  cards:
-    - title: "Know what the research says"
-      text: "Short, plain summaries of the studies, so families can decide for themselves."
-    - title: "Teachers before tech"
-      text: "Teachers know our kids best. We want to back them up, and work with them and the district on when classrooms use devices and on clear phone rules."
-    - title: "More time offline, together"
-      text: "Get-togethers and shared family agreements. Saying no to screens is easier when other families are saying it too."
+  intro: >-
+    We believe kids learn best from great teachers. Teachers know our kids best, and we want to back them up and work with them and the district on how classrooms use technology.
+  # The asks below are shown as numbered rows. Markdown is allowed in the points.
+  schools_heading: "What we're asking Falmouth schools for"
+  schools_credit: "Adapted from [Schools Beyond Screens](https://schoolsbeyondscreens.com/reform-proposals)."
+  asks:
+    - title: "Fewer devices in the early grades"
+      points:
+        - "Eliminate all device use for K–2."
+        - "Eliminate 1:1 device use for grades 3–8, with limited device use through a computer cart or lab model where it is appropriate for the curriculum."
+    - title: "Safer devices and apps"
+      points:
+        - "Block student access to YouTube, as well as all gaming, video-streaming and social media, on student devices."
+        - "Require all apps used for instruction or on school-issued devices to be ad-free."
+        - "Disable student access to any generative AI tools, apps, websites and software on all school-issued devices until this technology has been proven safe, legal and effective, and until age-appropriate guidelines are established."
+        - "Require explicit parental consent for each app that collects data, per FTC guidelines on COPPA."
+    - title: "Screen-free parts of the day"
+      points:
+        - "Prohibit all student device use during passing periods, lunch and recess."
+        - "Prohibit screen time from being used as a reward, incentive or behavioral reinforcement for students."
+    - title: "Transparency and choice for families"
+      points:
+        - "Be transparent about technology use in schools, both on devices and in teacher-led instruction."
+        - "Create clear pathways for parents and students who wish to opt out of device-based instruction, without penalty or reprisal, and provide low-tech alternatives."
+        - "Require all EdTech products to meet independent standards for efficacy, and to prove that any benefits outweigh potential risks."
 
 # Link cards shown right after "What we're working toward".
 learn:
   heading: "Learn more"
   cards:
     - eyebrow: "Classroom Tech"
-      title: "What we're asking Falmouth schools to change"
-      text: "More teacher time and less screen time in class, and how that compares with what the district does now."
+      title: "The questions we're asking the district"
+      text: "What we still don't know about screen time in Falmouth classrooms, and how the district's approach compares with the research."
       page: "/classroom-tech"
-      label: "See our asks"
+      label: "See the questions"
     - eyebrow: "The Evidence"
       title: "The research and what other districts are doing"
       text: "What studies have found, a five-minute Senate testimony worth watching, and what Cambridge, LA, Worcester and Boston are doing."

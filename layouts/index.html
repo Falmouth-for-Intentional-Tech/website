@@ -83,15 +83,30 @@
 
 <section id="goals" class="section">
   <h2>{{ $h.goals.heading }}</h2>
-  <div class="cards">
-    {{ range $i, $c := $h.goals.cards }}
-    <div class="card">
-      <span class="card-num">{{ add $i 1 }}</span>
-      <h3>{{ $c.title }}</h3>
-      <p>{{ $c.text }}</p>
+  {{ with $h.goals.intro }}<p>{{ . }}</p>{{ end }}
+  {{ with $h.goals.asks }}
+  <h3 class="learn-heading">{{ $h.goals.schools_heading }}</h3>
+  <div class="grid grid-1">
+    {{ range $i, $a := . }}
+    <div class="box box-row">
+      <div class="box-head"><span class="card-num">{{ add $i 1 }}</span><h3>{{ $a.title }}</h3></div>
+      <div class="box-body"><ul>{{ range $a.points }}<li>{{ . | markdownify }}</li>{{ end }}</ul></div>
     </div>
     {{ end }}
   </div>
+  {{ with $h.goals.schools_credit }}<p class="muted small">{{ . | markdownify }}</p>{{ end }}
+  {{ end }}
+  {{ with $h.goals.cards }}
+  <h3 class="learn-heading">{{ $h.goals.community_heading }}</h3>
+  <div class="cards">
+    {{ range . }}
+    <div class="card">
+      <h3>{{ .title }}</h3>
+      <p>{{ .text }}</p>
+    </div>
+    {{ end }}
+  </div>
+  {{ end }}
   {{ with $h.learn }}
   <h3 class="learn-heading">{{ .heading }}</h3>
   <div class="learn">

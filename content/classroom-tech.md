@@ -1,39 +1,13 @@
 ---
 title: Classroom Tech
 description: What we're asking Falmouth Public Schools to change about classroom technology, and why.
-eyebrow: "What we're asking for"
-lede: "We're asking Falmouth Public Schools to use classroom technology on purpose, so teachers, not screens, are at the center of learning. That means less of it in the early grades, clear limits on what's allowed, and a real say for families. For the research behind it and what other districts are doing, see [The Evidence](/evidence/)."
+eyebrow: "Questions for the district"
+lede: "We're asking Falmouth Public Schools to use classroom technology on purpose, so teachers, not screens, are at the center of learning. That means less of it in the early grades, clear limits on what's allowed, and a real say for families. Our full list of recommendations is on the [home page](/#goals). For the research behind it and what other districts are doing, see [The Evidence](/evidence/)."
 head_photo: "img/classroom-sketching.jpg"
 head_photo_alt: "A student in glasses sketching from a drawing book, with classmates drawing at the table behind him"
 head_photo_credit: 'Photo by <a href="https://unsplash.com/@cdc?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">CDC</a> on <a href="https://unsplash.com/photos/boy-in-green-sweater-writing-on-white-paper-GDokEYnOfnE?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>'
 ---
 
-
-## What we're advocating for
-
-These recommendations are adapted from [Schools Beyond Screens](https://schoolsbeyondscreens.com/reform-proposals).
-
-{{< grid cols="1" >}}
-{{< box class="row" num="1" title="Fewer devices in the early grades" >}}
-- Eliminate all device use for K–2.
-- Eliminate 1:1 device use for grades 3–8, with limited device use through a computer cart or lab model where it is appropriate for the curriculum.
-{{< /box >}}
-{{< box class="row" num="2" title="Safer devices and apps" >}}
-- Block student access to YouTube, as well as all gaming, video-streaming and social media, on student devices.
-- Require all apps used for instruction or on school-issued devices to be ad-free.
-- Disable student access to any generative AI tools, apps, websites and software on all school-issued devices until this technology has been proven safe, legal and effective, and until age-appropriate guidelines are established.
-- Require explicit parental consent for each app that collects data, per FTC guidelines on COPPA.
-{{< /box >}}
-{{< box class="row" num="3" title="Screen-free parts of the day" >}}
-- Prohibit all student device use during passing periods, lunch and recess.
-- Prohibit screen time from being used as a reward, incentive or behavioral reinforcement for students.
-{{< /box >}}
-{{< box class="row" num="4" title="Transparency and choice for families" >}}
-- Be transparent about technology use in schools, both on devices and in teacher-led instruction.
-- Create clear pathways for parents and students who wish to opt out of device-based instruction, without penalty or reprisal, and provide low-tech alternatives.
-- Require all EdTech products to meet independent standards for efficacy, and to prove that any benefits outweigh potential risks.
-{{< /box >}}
-{{< /grid >}}
 
 ## Questions we're asking
 
@@ -61,6 +35,29 @@ Falmouth has had a full 1:1 Chromebook program since the 2015–16 school year. 
 
 {{< box class="dark big" >}}
 **We aren't asking Falmouth to give up technology.** We're asking the district to start from the evidence: use screens where they clearly help, and limit them everywhere else, especially in the early grades.
+{{< /box >}}
+
+## Current written policy
+
+Falmouth's [Elementary Student Handbook](https://docs.google.com/document/d/1eHv7K1IVXXcIQHT9qfqAo0CxoiDxFHfz/edit) covers technology mostly in its Technology Responsible Use Policy. It has a clear phone rule, but says little about how much, or how early, students use school devices.
+
+| The handbook says | What it leaves out |
+| --- | --- |
+| Personal phones, tablets and smartwatches are "not permitted from bell to bell." (p. 33) | This matches what we're asking for. But the glossary says students "may be asked to use their own electronic devices" (p. 91), which contradicts the stated policy. |
+| Technology is "an integrated part of the curriculum across subjects and grades in developmentally appropriate ways." (p. 65) | No limit on daily screen time at any grade, and "developmentally appropriate" is not defined. |
+| Parents "must agree to and sign" a digital use form every year, and "the District shall determine when and which digital resources" are available. (p. 71) | No way for families to opt out of device-based instruction or of individual apps. |
+| Filtering is in place, but "it is impossible to fully control what materials may be accessed." (p. 64) | No list of what's blocked on student devices. |
+| Students may not play games "unless directed to by a faculty or staff member for educational purposes." (p. 68) | Doesn't address whether screen time can be used as a reward, or whether school devices can be used during social times like lunch, recess or indoor recess. |
+
+The handbook also leaves out:
+
+- **Chromebooks.** They aren't mentioned by name, and there's nothing about the 1:1 program, whether devices go home, or rules for using them at home.
+- **Screen time.** Nothing on how much time students spend on devices in any grade.
+- **Artificial intelligence.** No mention of AI, or of whether students may use AI tools such as chatbots.
+- **Student data privacy.** The handbook covers Google Workspace accounts (p. 69) and says the district monitors student accounts (pp. 65, 69), but not what information Google and other education companies collect about students, or how it's protected.
+
+{{< box class="accent big" >}}
+**The handbook says that "our educators' interactions and connections with our students are essential to sustained engagement in teaching and learning" (p. 72). We agree, which is why we are asking for less screen time on 1:1 devices (e.g., Chromebook or tablet).**
 {{< /box >}}
 
 <p class="next"><a href="{{< relref "evidence.md" >}}">See the research and what other districts are doing →</a></p>

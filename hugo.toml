@@ -94,6 +94,10 @@ enableRobotsTXT = true
     name = "Events"
     pageRef = "/events"
     weight = 6
+  [[menus.main]]
+    name = "Who We Are"
+    pageRef = "/who-we-are"
+    weight = 7
   # Resources is hidden for now. To bring it back, uncomment these lines:
   # [[menus.main]]
   #   name = "Resources"

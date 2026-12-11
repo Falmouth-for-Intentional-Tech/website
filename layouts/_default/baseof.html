@@ -36,7 +36,7 @@
     | jsonify | safeJS }}
   </script>
   {{- end }}
-  <link rel="stylesheet" href="{{ "css/style.css" | relURL }}">
+  <link rel="stylesheet" href="{{ "css/style.css" | relURL }}?v={{ substr (os.ReadFile "static/css/style.css" | md5) 0 8 }}">
   {{ partial "analytics.html" . }}
 </head>
 <body id="top">

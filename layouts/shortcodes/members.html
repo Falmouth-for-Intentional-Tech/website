@@ -1,0 +1,17 @@
+{{/* Grid of member cards from data/members.yaml. Usage: {{< members >}} */}}
+<div class="members">
+  {{ range hugo.Data.members }}
+  <div class="card member">
+    {{ if .photo }}
+    <img class="member-photo" src="{{ .photo | relURL }}" alt="Photo of {{ .name }}" width="160" height="160" loading="lazy">
+    {{ else }}
+    {{ $initials := "" }}{{ range first 2 (split .name " ") }}{{ $initials = printf "%s%s" $initials (substr . 0 1) }}{{ end }}
+    <span class="member-photo member-initials" aria-hidden="true">{{ $initials | upper }}</span>
+    {{ end }}
+    <h3>{{ .name }}</h3>
+    {{ with .role }}<p class="box-eyebrow">{{ . }}</p>{{ end }}
+    {{ with .about }}<p class="member-about">{{ . }}</p>{{ end }}
+    {{ with .bio }}<p>{{ . | markdownify }}</p>{{ end }}
+  </div>
+  {{ end }}
+</div>

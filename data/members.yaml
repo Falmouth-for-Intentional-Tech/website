@@ -1,0 +1,33 @@
+# ------------------------------------------------------------
+#  Who We Are: the people shown on /who-we-are/.
+#  One block per person, in the order they should appear. Copy a block to add someone.
+#
+#  name:  how they'd like to be listed (first name + last initial is fine)
+#  role:  optional, e.g. "Co-organizer", "Schools liaison". "" hides it.
+#  about: optional short line under the name, e.g. "Parent of a 2nd grader at Mullen-Hall". "" hides it.
+#  photo: optional, a square-ish photo saved in static/img/members/, e.g. "img/members/jane.jpg".
+#         "" shows their initials in a circle instead.
+#  bio:   2–3 sentences, written in the third person (e.g. "Sam has lived in Falmouth since…").
+#
+#  Get each person's OK before adding their name, photo and children's school or grade.
+#  Photos are adults only: please don't include children.
+#  TODO: replace the placeholder entries below.
+# ------------------------------------------------------------
+
+- name: "Harriet"
+  role: "Co-organizer"
+  about: "Parent of two preschoolers"
+  photo: "img/members/member-1.jpg"
+  bio: "Harriet has lived in Falmouth on and off since 2010. She is a computational biologist at Woods Hole Oceanographic Institution who teaches computing to undergraduate and graduate students. She knows firsthand how computers can help learning... and where they get in the way. In her free time you will find her biking around town with her kids or swimming at the beach."
+
+- name: "Member Name"
+  role: "Schools liaison"
+  about: "Parent of a 4th grader"
+  photo: ""
+  bio: "A few sentences about who they are, why they got involved, and what they care about. Placeholder text."
+
+- name: "Member Name"
+  role: ""
+  about: "Falmouth teacher and parent"
+  photo: ""
+  bio: "A few sentences about who they are, why they got involved, and what they care about. Placeholder text."

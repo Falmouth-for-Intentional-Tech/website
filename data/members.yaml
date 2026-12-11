@@ -14,11 +14,11 @@
 #  TODO: replace the placeholder entries below.
 # ------------------------------------------------------------
 
-- name: "Harriet"
+- name: "Harriet Alexander"
   role: "Co-organizer"
   about: "Parent of two preschoolers"
   photo: "img/members/member-1.jpg"
-  bio: "Harriet has lived in Falmouth on and off since 2010. She is a computational biologist at Woods Hole Oceanographic Institution who teaches computing to undergraduate and graduate students. She knows firsthand how computers can help learning... and where they get in the way. In her free time you will find her biking around town with her kids or swimming at the beach."
+  bio: "Harriet has lived in Falmouth on and off since 2010. She is a computational biologist at Woods Hole Oceanographic Institution who teaches computing to undergraduate and graduate students. She knows firsthand how computers can help learning... and where they get in the way. In her free time you will find her biking around town with her kids or working in her garden."
 
 - name: "Katie Williamson"
   role: "Member"
@@ -31,3 +31,9 @@
   about: "Parent of two at North Falmouth Elementary"
   photo: "img/members/member-3.jpg"
   bio: "Cristina Holt washed ashore in Falmouth more than 10 years ago and is raising her family here. She runs operations for a local architecture firm and volunteers with VIPS and several other groups around town. She can often be found chatting on the beach, on the bike path, at the farm, anywhere. Those conversations led her to Falmouth for Intentional Tech, where she is helping turn shared concerns into action for the community."
+
+- name: "Sofia Ibarrarán-Viniegra"
+  role: "Member"
+  about: "Parent of two"
+  photo: ""
+  bio: "Sofia has lived in Falmouth since 2014 and is a mom of two. She works as a project manager at Woods Hole Oceanographic Institution. She is passionate about learning and wants to make sure decisions are based on what is best for kids' learning, health and future."

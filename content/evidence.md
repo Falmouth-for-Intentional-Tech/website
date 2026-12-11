@@ -40,9 +40,9 @@ Families differ in how closely they can supervise home use, so unrestricted take
 {{< /box >}}
 {{< /grid >}}
 
-## Who's affected most
+## Who is most affected?
 
-Across several studies, one pattern repeats: when learning moves onto screens, students with the least support at home tend to lose the most. That matters in Falmouth, where more than half of students (51%) are "high needs" and more than a third (36%) are low-income ([Massachusetts DESE school profiles, 2025–26](https://profiles.doe.mass.edu/profiles/student.aspx?orgcode=00960000&orgtypecode=5&leftNavId=305)).
+Several studies suggest that when more learning happens on screens, students with less support at home benefit less and can fall further behind. That matters in Falmouth, where more than a third of students (36%) are low-income and more than half (51%) are "high needs" ([Massachusetts DESE school profiles, 2025–26](https://profiles.doe.mass.edu/profiles/student.aspx?orgcode=00960000&orgtypecode=5&leftNavId=305)).
 
 {{< grid cols="2" >}}
 {{< box num="1" title="Home computers lowered scores most for disadvantaged students" >}}
@@ -53,9 +53,6 @@ Romania gave computer vouchers to about 35,000 low-income students. Their comput
 {{< /box >}}
 {{< box num="3" title="Online courses hurt struggling students most" >}}
 Students in online sections did substantially worse than students in the same courses taught in person, and the gap was largest for students with lower prior grades. Most of this research is in college courses. ([Bettinger & Loeb, 2017](https://www.brookings.edu/research/promises-and-pitfalls-of-online-education/))
-{{< /box >}}
-{{< box num="4" title="Lower-income kids already have more screen time" >}}
-Tweens and teens in lower-income homes average 9 hours 19 minutes of entertainment screen time a day, compared with 7 hours 16 minutes in higher-income homes, not counting school. Time on school devices adds to an already higher total. ([Common Sense Media, 2021](https://www.commonsensemedia.org/articles/tweens-teens-and-screens-what-our-new-research-uncovers))
 {{< /box >}}
 {{< /grid >}}
 

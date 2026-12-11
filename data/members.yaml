@@ -20,11 +20,11 @@
   photo: "img/members/member-1.jpg"
   bio: "Harriet has lived in Falmouth on and off since 2010. She is a computational biologist at Woods Hole Oceanographic Institution who teaches computing to undergraduate and graduate students. She knows firsthand how computers can help learning... and where they get in the way. In her free time you will find her biking around town with her kids or swimming at the beach."
 
-- name: "Member Name"
-  role: "Schools liaison"
-  about: "Parent of a 4th grader"
-  photo: ""
-  bio: "A few sentences about who they are, why they got involved, and what they care about. Placeholder text."
+- name: "Katie Williamson"
+  role: "Member"
+  about: "Parent of four"
+  photo: "img/members/member-2.jpg"
+  bio: "Katie Williamson is a born-and-raised Falmouth mother of four and president of the Mullen-Hall PTO. She works as a pharmacy technician at Cape Cod Hospital, is a longtime runner who has completed the Falmouth Road Race many times, and is a member of Cape Cod Church. Katie can often be found walking the woods behind her house with her kids on the way to fish in the pond. She believes children belong outside in the early years, and that tech is best learned as a tool, used intentionally, once kids are old enough."
 
 - name: "Member Name"
   role: ""

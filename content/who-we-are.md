@@ -5,7 +5,7 @@ eyebrow: "Falmouth, MA"
 lede: "We're Falmouth parents, caregivers and educators who started comparing notes about screens and kids, and decided to do something together. We're volunteers, and we're part of [Turning Life On](https://www.turninglifeon.org/), a coalition of parent-led groups across Massachusetts."
 ---
 
-## The organizers
+## Our members
 
 {{< members >}}
 

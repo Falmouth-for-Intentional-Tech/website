@@ -304,3 +304,15 @@ section[id] { scroll-margin-top: 1rem; }
 .member .box-eyebrow { margin-bottom: .4rem !important; }
 .member-about { font-style: italic; margin-top: 0 !important; }
 .member p { margin-top: .5rem; }
+
+/* Home page "Meet some of our team" */
+.team-featured { display: grid; grid-template-columns: 160px 1fr; gap: 1.5rem; align-items: start; margin: 1.5rem 0 1rem; }
+.team-featured .member-photo { width: 160px; height: 160px; margin: 0; }
+.team-featured h3 { margin: 0 0 .2rem; }
+.team-featured .member-about { font-style: italic; margin-top: 0; }
+.team-others { list-style: none; padding: 0; margin: 1rem 0; display: flex; flex-wrap: wrap; gap: 1.25rem; }
+.team-others a { display: flex; flex-direction: column; align-items: center; gap: .4rem; text-decoration: none; color: var(--ink); font-size: .9rem; max-width: 110px; text-align: center; }
+.team-others img, .team-others .member-initials { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; font-size: 1.3rem; }
+@media (max-width: 640px) {
+  .team-featured { grid-template-columns: 1fr; justify-items: center; text-align: center; }
+}

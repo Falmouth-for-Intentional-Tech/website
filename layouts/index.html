@@ -13,12 +13,40 @@
 <section class="hero">
   <p class="eyebrow">{{ $h.hero.eyebrow }}</p>
   <h1>{{ $h.hero.heading }}</h1>
-  <p class="tagline">{{ $h.hero.text }}</p>
+  {{ with $h.hero.paragraphs }}{{ range . }}<p class="tagline">{{ . }}</p>{{ end }}{{ else }}<p class="tagline">{{ $h.hero.text }}</p>{{ end }}
   <div class="cta">
     <a class="btn" href="{{ partial "signup-url.html" . }}" {{ if not site.Params.signupEndpoint }}target="_blank" rel="noopener"{{ end }}>{{ site.Params.signupLabel }} →</a>
     {{ with and site.Params.memberInvites $h.hero.secondary_url }}<a class="btn btn-outline" href="{{ if eq . "updates" }}{{ partial "updates-url.html" $ }}{{ else }}{{ . }}{{ end }}">{{ $h.hero.secondary_label }}</a>{{ end }}
   </div>
 </section>
+
+{{ with and $h.team hugo.Data.members }}{{ $m := . }}
+<section id="team" class="section">
+  <h2>{{ $h.team.heading }}</h2>
+  {{ with index $m 0 }}
+  <div class="card team-featured">
+    {{ if .photo }}<img class="member-photo" src="{{ .photo | relURL }}" alt="Photo of {{ .name }}" width="160" height="160" loading="lazy">{{ else }}{{ $i := "" }}{{ range first 2 (split .name " ") }}{{ $i = printf "%s%s" $i (substr . 0 1) }}{{ end }}<span class="member-photo member-initials" aria-hidden="true">{{ $i | upper }}</span>{{ end }}
+    <div>
+      <h3>{{ .name }}</h3>
+      {{ with .role }}<p class="box-eyebrow">{{ . }}</p>{{ end }}
+      {{ with .about }}<p class="member-about">{{ . }}</p>{{ end }}
+      {{ with .home_bio | default .bio }}<p>{{ . | markdownify }}</p>{{ end }}
+    </div>
+  </div>
+  {{ end }}
+  {{ if gt (len $m) 1 }}
+  <ul class="team-others">
+    {{ range after 1 $m }}
+    <li><a href="{{ $h.team.link_url | relURL }}">
+      {{ if .photo }}<img src="{{ .photo | relURL }}" alt="" width="72" height="72" loading="lazy">{{ else }}{{ $i := "" }}{{ range first 2 (split .name " ") }}{{ $i = printf "%s%s" $i (substr . 0 1) }}{{ end }}<span class="member-initials" aria-hidden="true">{{ $i | upper }}</span>{{ end }}
+      <span>{{ .name }}</span>
+    </a></li>
+    {{ end }}
+  </ul>
+  {{ end }}
+  <p><a href="{{ $h.team.link_url | relURL }}">{{ $h.team.link_label }} →</a></p>
+</section>
+{{ end }}
 
 <section class="band band-tint">
   <div class="split">

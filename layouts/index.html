@@ -13,7 +13,7 @@
 <section class="hero">
   <p class="eyebrow">{{ $h.hero.eyebrow }}</p>
   <h1>{{ $h.hero.heading }}</h1>
-  <p class="tagline">{{ $h.hero.text }}</p>
+  {{ with $h.hero.paragraphs }}{{ range . }}<p class="tagline">{{ . }}</p>{{ end }}{{ else }}<p class="tagline">{{ $h.hero.text }}</p>{{ end }}
   <div class="cta">
     <a class="btn" href="{{ partial "signup-url.html" . }}" {{ if not site.Params.signupEndpoint }}target="_blank" rel="noopener"{{ end }}>{{ site.Params.signupLabel }} →</a>
     {{ with and site.Params.memberInvites $h.hero.secondary_url }}<a class="btn btn-outline" href="{{ if eq . "updates" }}{{ partial "updates-url.html" $ }}{{ else }}{{ . }}{{ end }}">{{ $h.hero.secondary_label }}</a>{{ end }}

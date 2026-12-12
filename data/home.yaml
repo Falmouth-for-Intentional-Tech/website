@@ -15,8 +15,14 @@ banner:
 hero:
   eyebrow: "Falmouth, MA"
   heading: "Room to grow up."          # TODO: your slogan
-  text: >-
-    We're Falmouth families who want our kids to have more time to play, think and talk to each other, at school and at home. We believe kids learn best from great teachers, not screens. Technology has a place in school. We would just like it to be a smaller and more purposeful one.
+  # Opening paragraphs under the heading (one per entry).
+  paragraphs:
+    - >-
+      Falmouth for Intentional Tech began the way many things do: parents talking on the playground. We realized the conversations we were having about kids, screens and school were conversations lots of families were having.
+    - >-
+      We want our kids to have time to play, think and talk with each other, at school and at home. We believe kids learn best from great teachers and real connection. Technology has a place in school, and we want its use to be intentional, matched to age and tied to a clear purpose.
+    - >-
+      Whether you are a parent, grandparent, teacher or neighbor, join the conversation.
 
   # Secondary button next to "Join". Leave url "" to hide it.
   secondary_label: "Just send me updates"

@@ -9,7 +9,7 @@
     <span class="member-photo member-initials" aria-hidden="true">{{ $initials | upper }}</span>
     {{ end }}
     <h3>{{ .name }}</h3>
-    {{ with .role }}<p class="box-eyebrow">{{ . }}</p>{{ end }}
+    {{ with and site.Params.showMemberRoles .role }}<p class="box-eyebrow">{{ . }}</p>{{ end }}
     {{ with .about }}<p class="member-about">{{ . }}</p>{{ end }}
     {{ with .bio }}<p>{{ . | markdownify }}</p>{{ end }}
   </div>

@@ -28,7 +28,7 @@
     {{ if .photo }}<img class="member-photo" src="{{ .photo | relURL }}" alt="Photo of {{ .name }}" width="160" height="160" loading="lazy">{{ else }}{{ $i := "" }}{{ range first 2 (split .name " ") }}{{ $i = printf "%s%s" $i (substr . 0 1) }}{{ end }}<span class="member-photo member-initials" aria-hidden="true">{{ $i | upper }}</span>{{ end }}
     <div>
       <h3>{{ .name }}</h3>
-      {{ with .role }}<p class="box-eyebrow">{{ . }}</p>{{ end }}
+      {{ with and site.Params.showMemberRoles .role }}<p class="box-eyebrow">{{ . }}</p>{{ end }}
       {{ with .about }}<p class="member-about">{{ . }}</p>{{ end }}
       {{ with .home_bio | default .bio }}<p>{{ . | markdownify }}</p>{{ end }}
     </div>

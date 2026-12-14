@@ -12,6 +12,8 @@ enableRobotsTXT = true
   tagline  = "Falmouth families working toward healthier, more intentional tech use in our schools and homes."
   location = "Falmouth, MA"
   footerBlurb = "Falmouth families working toward healthier, more intentional tech use for our kids."
+  # Show each person's role (e.g. "Co-organizer") on Who We Are and the home page team section.
+  showMemberRoles = false
   email    = "hello@falmouthfit.org"   # group contact email (Cloudflare Email Routing)
   googleAnalytics = "G-7B1N8H5SQ9"   # Google Analytics 4 Measurement ID, e.g. "G-ABC123XYZ"; "" turns it off
 

@@ -1,4 +1,19 @@
 <footer class="site-footer">
+  {{ with hugo.Data.home.partners }}
+  <div class="wrap">
+    <div class="partner-strip">
+      <p class="footer-head">Our partners</p>
+      <div class="partner-strip-list">
+        {{ range . }}
+        <a class="partner-item" href="{{ .url }}" target="_blank" rel="noopener">
+          <span class="partner-item-logo">{{ with .logo }}<img src="{{ . | relURL }}" alt="" loading="lazy">{{ end }}</span>
+          <span><strong>{{ .name }}</strong><br>{{ .text }}</span>
+        </a>
+        {{ end }}
+      </div>
+    </div>
+  </div>
+  {{ end }}
   <div class="wrap footer-grid">
     <div>
       <p class="brand notranslate" translate="no">{{ site.Title }}</p>
@@ -12,7 +27,6 @@
       <p class="footer-head">Connect</p>
       <a href="{{ partial "signup-url.html" . }}" {{ if not site.Params.signupEndpoint }}target="_blank" rel="noopener"{{ end }}>Join the group</a>
       <a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a>
-      {{ range site.Params.partners }}{{ if .url }}<a href="{{ .url }}" target="_blank" rel="noopener">{{ .name }}</a>{{ end }}{{ end }}
     </div>
   </div>
   <div class="wrap footer-base">© {{ now.Year }} {{ site.Title }} · {{ site.Params.location }} · Family-led, volunteer-run</div>

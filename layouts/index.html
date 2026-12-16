@@ -11,33 +11,6 @@
   </div>
 </section>
 
-{{ with and $h.team.show hugo.Data.members }}{{ $m := . }}
-<section id="team" class="section">
-  <h2>{{ $h.team.heading }}</h2>
-  {{ with index $m 0 }}
-  <div class="card team-featured">
-    {{ if .photo }}<img class="member-photo" src="{{ .photo | relURL }}" alt="Photo of {{ .name }}" width="160" height="160" loading="lazy">{{ else }}{{ $i := "" }}{{ range first 2 (split .name " ") }}{{ $i = printf "%s%s" $i (substr . 0 1) }}{{ end }}<span class="member-photo member-initials" aria-hidden="true">{{ $i | upper }}</span>{{ end }}
-    <div>
-      <h3>{{ .name }}</h3>
-      {{ with and site.Params.showMemberRoles .role }}<p class="box-eyebrow">{{ . }}</p>{{ end }}
-      {{ with .about }}<p class="member-about">{{ . }}</p>{{ end }}
-      {{ with .home_bio | default .bio }}<p>{{ . | markdownify }}</p>{{ end }}
-    </div>
-  </div>
-  {{ end }}
-  {{ if gt (len $m) 1 }}
-  <ul class="team-others">
-    {{ range after 1 $m }}
-    <li>
-      {{ if .photo }}<img src="{{ .photo | relURL }}" alt="" width="72" height="72" loading="lazy">{{ else }}{{ $i := "" }}{{ range first 2 (split .name " ") }}{{ $i = printf "%s%s" $i (substr . 0 1) }}{{ end }}<span class="member-initials" aria-hidden="true">{{ $i | upper }}</span>{{ end }}
-      <span>{{ .name }}</span>
-    </li>
-    {{ end }}
-  </ul>
-  {{ end }}
-</section>
-{{ end }}
-
 <section class="band band-tint">
   <div class="split">
     {{ $count := 0 }}
@@ -61,6 +34,21 @@
   </div>
 </section>
 
+{{ with $h.team }}{{ if .show }}
+<section id="who-we-are" class="section">
+  <h2>{{ .heading }}</h2>
+  {{ with .intro }}<p>{{ . }}</p>{{ end }}
+  <a class="team-link" href="{{ .link_url | relURL }}">
+    <span class="headshots">
+      {{ range hugo.Data.members }}
+      {{ with .headshot | default .photo }}<img src="{{ . | relURL }}" alt="" width="52" height="52" loading="lazy">{{ else }}{{ $i := "" }}{{ range first 2 (split .name " ") }}{{ $i = printf "%s%s" $i (substr . 0 1) }}{{ end }}<span class="headshot-initials" aria-hidden="true">{{ $i | upper }}</span>{{ end }}
+      {{ end }}
+    </span>
+    <span class="team-link-label">{{ .link_label }} →</span>
+  </a>
+</section>
+{{ end }}{{ end }}
+
 {{ with hugo.Data.home.banner }}{{ if .image }}
 <figure class="banner">
   <img src="{{ .image | relURL }}" alt="{{ .alt }}" width="1500" height="1125"{{ with .focus }} style="object-position: {{ . | safeCSS }}"{{ end }} loading="lazy">
@@ -73,23 +61,6 @@
   {{ range $h.about.paragraphs }}<p>{{ . }}</p>{{ end }}
   {{ with $h.about.photo }}<img class="about-photo" src="{{ . | relURL }}" alt="{{ $h.about.photo_alt }}" width="1430" height="1035" loading="lazy">{{ end }}
   <p class="muted">{{ $h.about.leaders }}</p>
-  {{ with $h.about.partners }}
-  <div class="partners">
-    {{ range $p := . }}
-    <div class="card partner">
-      {{ with .logo }}
-      <a class="partner-logo" href="{{ $p.url }}" target="_blank" rel="noopener">
-        <img src="{{ . | relURL }}" alt="{{ $p.name }} logo" loading="lazy">
-      </a>
-      {{ end }}
-      <h3>Partner: {{ .name }}</h3>
-      <p>{{ .text }}</p>
-      {{ $label := .label | default (printf "Visit %s" .name) }}
-      {{ with .url }}<a href="{{ . }}" target="_blank" rel="noopener">{{ $label }} →</a>{{ end }}
-    </div>
-    {{ end }}
-  </div>
-  {{ end }}
 </section>
 
 <section id="data" class="section">
@@ -112,9 +83,9 @@
   {{ with $h.goals.asks }}
   <h3 class="learn-heading">{{ $h.goals.schools_heading }}</h3>
   <div class="grid grid-1">
-    {{ range $i, $a := . }}
+    {{ range $a := . }}
     <div class="box box-row">
-      <div class="box-head"><span class="card-num">{{ add $i 1 }}</span><h3>{{ $a.title }}</h3></div>
+      <div class="box-head"><h3>{{ $a.title }}</h3></div>
       <div class="box-body"><ul>{{ range $a.points }}<li>{{ . | markdownify }}</li>{{ end }}</ul></div>
     </div>
     {{ end }}

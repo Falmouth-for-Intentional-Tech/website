@@ -3,13 +3,19 @@
 #  Lines marked TODO are placeholders.
 # ------------------------------------------------------------
 
-# Photo below the member count on the home page (also used when the site is shared). Set image: "" to hide it.
+# Photo behind the group name at the top of every page (also used when the site is shared).
+# Set image: "" for a plain white header. The crop is tuned to this photo in static/css/style.css (.has-photo).
 banner:
+  image: "img/nobska-light.jpg"
+  # Credit shown small in the photo's corner (HTML allowed, as copied from Unsplash). "" hides it.
+  credit: 'Photo by <a href="https://unsplash.com/@emiddlephoto?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Evan Middleton</a> on <a href="https://unsplash.com/photos/white-and-red-lighthouse-on-island-surrounded-by-water-under-white-clouds-during-daytime-OptHIXKHuSQ?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>'
+
+# Second photo, below the "Who we are" section. Set image: "" to hide it.
+# focus: which part stays in view when the photo is cropped, "left/right% top/bottom%".
+field_photo:
   image: "img/field-kids.jpg"
   alt: "Kids running across a big field under fall trees and a sunset sky"
-  # Which part of the photo stays in view when the banner crops it: "left/right% top/bottom%".
   focus: "50% 64%"
-  # Optional credit shown small in the photo's corner (HTML allowed). "" hides it.
   credit: ""
 
 hero:

@@ -49,7 +49,7 @@
 </section>
 {{ end }}{{ end }}
 
-{{ with hugo.Data.home.banner }}{{ if .image }}
+{{ with $h.field_photo }}{{ if .image }}
 <figure class="banner">
   <img src="{{ .image | relURL }}" alt="{{ .alt }}" width="1500" height="1125"{{ with .focus }} style="object-position: {{ . | safeCSS }}"{{ end }} loading="lazy">
   {{ with .credit }}<figcaption>{{ . | safeHTML }}</figcaption>{{ end }}

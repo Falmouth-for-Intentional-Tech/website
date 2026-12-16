@@ -1,10 +1,14 @@
 {{ partial "translate.html" . }}
 <header class="site-header">
-  <div class="wrap header-inner">
-    <div class="brand-block">
+  {{ $b := hugo.Data.home.banner }}
+  <div class="brand-band{{ if $b.image }} has-photo{{ end }}"{{ with $b.image }} style="background-image: url('{{ . | relURL }}')"{{ end }}>
+    <div class="wrap brand-block">
       <a class="brand notranslate" translate="no" href="{{ "" | relURL }}">{{ site.Title }}</a>
       {{ with site.Params.subtitle }}<p class="brand-subtitle">{{ . }}</p>{{ end }}
     </div>
+    {{ if $b.image }}{{ with $b.credit }}<p class="brand-credit">{{ . | safeHTML }}</p>{{ end }}{{ end }}
+  </div>
+  <div class="wrap header-inner">
     <nav>
       {{ $current := . }}
       {{ range site.Menus.main }}

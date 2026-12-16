@@ -37,14 +37,13 @@
   {{ if gt (len $m) 1 }}
   <ul class="team-others">
     {{ range after 1 $m }}
-    <li><a href="{{ $h.team.link_url | relURL }}">
+    <li>
       {{ if .photo }}<img src="{{ .photo | relURL }}" alt="" width="72" height="72" loading="lazy">{{ else }}{{ $i := "" }}{{ range first 2 (split .name " ") }}{{ $i = printf "%s%s" $i (substr . 0 1) }}{{ end }}<span class="member-initials" aria-hidden="true">{{ $i | upper }}</span>{{ end }}
       <span>{{ .name }}</span>
-    </a></li>
+    </li>
     {{ end }}
   </ul>
   {{ end }}
-  <p><a href="{{ $h.team.link_url | relURL }}">{{ $h.team.link_label }} →</a></p>
 </section>
 {{ end }}
 

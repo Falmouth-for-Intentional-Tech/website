@@ -18,11 +18,11 @@ hero:
   # Opening paragraphs under the heading (one per entry).
   paragraphs:
     - >-
-      Falmouth for Intentional Tech began the way many things do: parents talking on the playground. We realized the conversations we were having about kids, screens and school were conversations lots of families were having.
+     What does technology look like in Falmouth classrooms, and what do our kids gain from it? 
     - >-
-      We want our kids to have time to play, think and talk with each other, at school and at home. We believe kids learn best from great teachers and real connection. Technology has a place in school, and we want its use to be intentional, matched to age and tied to a clear purpose.
+     Falmouth for Intentional Tech is asking Falmouth Public Schools these questions. We believe technology has a place in school, and we want its use to be intentional, matched to age, and tied to a clear purpose.  
     - >-
-      Whether you are a parent, grandparent, teacher or neighbor, join the conversation.
+      Whether you are a parent, grandparent, teacher, or neighbor, join the conversation.
 
   # Secondary button next to "Join". Leave url "" to hide it.
   secondary_label: "Just send me updates"
@@ -30,11 +30,9 @@ hero:
 
 # "Meet some of our team" section under the Join button. People come from data/members.yaml:
 # the first person is shown large (using home_bio if they have one, otherwise bio);
-# everyone else is shown as small photos linking to the Who We Are page.
+# everyone else is shown as small photos with their names.
 team:
   heading: "Meet some of our team"
-  link_label: "Meet everyone"
-  link_url: "who-we-are/"
 
 stat:
   # Live count comes from Four Norms at build time (data/fournorms.json, written by the

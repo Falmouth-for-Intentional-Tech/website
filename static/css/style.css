@@ -311,7 +311,7 @@ section[id] { scroll-margin-top: 1rem; }
 .team-featured h3 { margin: 0 0 .2rem; }
 .team-featured .member-about { font-style: italic; margin-top: 0; }
 .team-others { list-style: none; padding: 0; margin: 1rem 0; display: flex; flex-wrap: wrap; gap: 1.25rem; }
-.team-others a { display: flex; flex-direction: column; align-items: center; gap: .4rem; text-decoration: none; color: var(--ink); font-size: .9rem; max-width: 110px; text-align: center; }
+.team-others li { display: flex; flex-direction: column; align-items: center; gap: .4rem; color: var(--ink); font-size: .9rem; max-width: 110px; text-align: center; }
 .team-others img, .team-others .member-initials { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; font-size: 1.3rem; }
 @media (max-width: 640px) {
   .team-featured { grid-template-columns: 1fr; justify-items: center; text-align: center; }

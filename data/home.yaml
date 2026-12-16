@@ -3,7 +3,7 @@
 #  Lines marked TODO are placeholders.
 # ------------------------------------------------------------
 
-# Photo across the top of the home page (also used when the site is shared). Set image: "" to hide it.
+# Photo below the member count on the home page (also used when the site is shared). Set image: "" to hide it.
 banner:
   image: "img/field-kids.jpg"
   alt: "Kids running across a big field under fall trees and a sunset sky"
@@ -32,6 +32,7 @@ hero:
 # the first person is shown large (using home_bio if they have one, otherwise bio);
 # everyone else is shown as small photos with their names.
 team:
+  show: false          # true = show this section on the home page
   heading: "Meet some of our team"
 
 stat:

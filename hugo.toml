@@ -1,4 +1,4 @@
-# ------------------------------------------------------------
+#------------------------------------------------------------
 #  Site settings: edit these first
 # ------------------------------------------------------------
 baseURL = "https://falmouthfit.org/"
@@ -10,6 +10,8 @@ enableRobotsTXT = true
 
 [params]
   tagline  = "Falmouth families working toward healthier, more intentional tech use in our schools and homes."
+  # Line under the group name at the top of every page. "" hides it.
+  subtitle = "Families working toward healthier, more intentional tech use in our schools and homes."
   location = "Falmouth, MA"
   footerBlurb = "Falmouth families working toward healthier, more intentional tech use for our kids."
   # Show each person's role (e.g. "Co-organizer") on Who We Are and the home page team section.

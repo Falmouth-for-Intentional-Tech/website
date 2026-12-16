@@ -1,7 +1,10 @@
 {{ partial "translate.html" . }}
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand notranslate" translate="no" href="{{ "" | relURL }}">{{ site.Title }}</a>
+    <div class="brand-block">
+      <a class="brand notranslate" translate="no" href="{{ "" | relURL }}">{{ site.Title }}</a>
+      {{ with site.Params.subtitle }}<p class="brand-subtitle">{{ . }}</p>{{ end }}
+    </div>
     <nav>
       {{ $current := . }}
       {{ range site.Menus.main }}

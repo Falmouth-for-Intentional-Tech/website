@@ -31,7 +31,7 @@
 - name: "Sofia Ibarrarán-Viniegra"
   role: "Co-organizer"
   about: "Parent of two"
-  photo: ""
+  photo: "img/members/member-7.jpg"
   bio: "Sofia has lived in Falmouth since 2014 and is a mom of two. She works as a project manager at Woods Hole Oceanographic Institution. She is passionate about learning and wants to make sure decisions are based on what is best for kids' learning, health and future."
 
 - name: "Katie Williamson"
@@ -49,7 +49,7 @@
 - name: "Abigail Noble"
   role: "Member"
   about: "Parent of a first grader"
-  photo: ""
+  photo: "img/members/member-8.jpg"
   bio: "Abigail has lived in Falmouth on and off since 2004 and now calls it her full-time home. She serves on two local boards and is a policy and data science consultant. She and her first grader love reading together for hours, traipsing through the woods geocaching, and playing family video games. She supports thoughtful and intentional policies on screen and AI use in schools, and informed choices at home."
 
 - name: "Ilene Karnow"
@@ -70,3 +70,9 @@
   about: "Parent of three"
   photo: "img/members/member-6.jpg"
   bio: "Nick grew up in Falmouth and is a dad of three. He has worked as an operations engineer across many industries, including oil and gas, power generation and pharmaceuticals, and now runs his own real estate business. An avid outdoorsman, he enjoys all Cape Cod has to offer, from fishing and hunting to boating. Nick knows how much technology and AI will change the world, and he joined Falmouth for Intentional Tech to ensure all kids have a healthy balance of screen time and access to the technology that will shape their future."
+
+- name: "Matt Karl"
+  role: "Member"
+  about: "Parent of a first grader"
+  photo: ""
+  bio: "Matt is a native Cape Codder who currently works as a software engineer. He started and ran a children's educational media company for eight years that frequently worked with PBS Kids, and has thought deeply about the quality of children's content. His work has been nominated for four Emmys and he has two technology-driven patents. Matt loves baking and watching TV with his kid, and works with cutting-edge AI technology on a daily basis. He advocates for no screens in classrooms through second grade and clear AI policies that protect children's data."

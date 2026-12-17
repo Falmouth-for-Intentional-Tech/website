@@ -32,6 +32,6 @@ We're planning our next meetings and events now, and we'll email you when dates 
 
 We're always looking for help with outreach, research summaries, events, and talking with schools. We know everyone is busy, so participate in whatever way fits your schedule. Email us at {{< email >}}.
 
-{{< box title="What's Four Norms?" class="tint narrow" >}}
+{{< box title="What's Four Norms?" class="tint" >}}
 We maintain our member list on <a href="https://www.fournorms.com/" target="_blank" rel="noopener">Four Norms</a>. Four Norms is a free website that hundreds of parent groups across the country use to organize. This is where we will post our events, letters, and petitions.
 {{< /box >}}

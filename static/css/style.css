@@ -322,8 +322,8 @@ section[id] { scroll-margin-top: 1rem; }
 .headshots img, .headshot-initials { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; }
 .headshot-initials { display: flex; align-items: center; justify-content: center; background: var(--tint); color: var(--ink); font-weight: 700; font-size: .95rem; }
 @media (max-width: 600px) {
-  .headshots { gap: .4rem; }
-  .headshots img, .headshot-initials { width: 46px; height: 46px; }
+  .headshots { gap: .5rem; }
+  .headshots img, .headshot-initials { width: 54px; height: 54px; }
 }
 
 /* Partner strip at the top of the footer */

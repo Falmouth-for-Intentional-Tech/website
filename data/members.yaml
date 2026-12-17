@@ -19,7 +19,7 @@
   role: "Co-organizer"
   about: "Mother of twin preschoolers"
   photo: "img/members/member-1.jpg"
-  bio: "Harriet fell in love with Falmouth when she moved here from Arkansas in 2010. She and her wife are now raising their twins in town. In her free time you will find her biking around town with her family or working in her garden. She is a computational biologist at Woods Hole Oceanographic Institution who teaches computing to undergraduate and graduate students, so she knows firsthand how computers can help learning... and where they get in the way."
+  bio: "Harriet moved to Falmouth from Arkansas in 2010 and fell in love with the town. She and her wife are raising their twins here, and with years of school ahead for both children, she is invested in the district's future. A computational scientist at Woods Hole Oceanographic Institution, she teaches computing to undergraduate and graduate students. She knows firsthand how computers can help learning, and, as more students turn to AI for answers, where they get in the way. In her free time she bikes around town with her family and works in her garden."
 
 - name: "Sarah Ambrose"
   role: "Co-organizer"
@@ -50,4 +50,23 @@
   role: "Member"
   about: "Parent of a first grader"
   photo: ""
-  bio: "Abigail has lived in Falmouth on and off since 2004. She serves on two local boards and is a chemistry, policy and data science consultant. She and her first grader love reading together for hours on end and traipsing through the woods geocaching, but also enjoy the occasional video game. Abigail wants thoughtful and intentional screen policies in Falmouth Public Schools."
+  bio: "Abigail has lived in Falmouth on and off since 2004 and now calls it her full-time home. She serves on two local boards and is a policy and data science consultant. She and her first grader love reading together for hours, traipsing through the woods geocaching, and playing family video games. She supports thoughtful and intentional policies on screen and AI use in schools, and informed choices at home."
+
+- name: "Ilene Karnow"
+  role: "Member"
+  about: "2026 Community Representative, North Falmouth Elementary School"
+  photo: ""
+  bio: "Ilene is the Freshman Academy Leader at Greater Lawrence Technical School and a board member of the Massachusetts Association of Vocational Administrators. In Falmouth, Ilene serves on the board of the North Falmouth Village Association and has spent six years as treasurer of the Falmouth Cultural Council."
+
+- name: "Forrest Horton"
+  role: "Member"
+  about: ""
+  photo: "img/members/member-5.jpg"
+  headshot: "img/members/member-5-head.jpg"
+  bio: "A North Falmouth resident since 2018, Forrest is an Earth scientist at Woods Hole Oceanographic Institution and a faculty member in the MIT-WHOI Joint Program. He is passionate about exploring the woods and marshes of Falmouth with his family, as well as the seafloor and remote volcanoes around the world. You may also spot him paddling his surfski kayak on Buzzards Bay."
+
+- name: "Nicholas Hanney"
+  role: "Member"
+  about: "Parent of three"
+  photo: "img/members/member-6.jpg"
+  bio: "Nick grew up in Falmouth and is a dad of three. He has worked as an operations engineer across many industries, including oil and gas, power generation and pharmaceuticals, and now runs his own real estate business. An avid outdoorsman, he enjoys all Cape Cod has to offer, from fishing and hunting to boating. Nick knows how much technology and AI will change the world, and he joined Falmouth for Intentional Tech to ensure all kids have a healthy balance of screen time and access to the technology that will shape their future."

@@ -38,8 +38,9 @@
 
 {{ with $h.team }}{{ if .show }}
 <section id="who-we-are" class="section">
+  {{ with .eyebrow }}<p class="eyebrow">{{ . }}</p>{{ end }}
   <h2>{{ .heading }}</h2>
-  {{ with .intro }}<p>{{ . }}</p>{{ end }}
+  {{ range .paragraphs }}<p>{{ . }}</p>{{ end }}
   <a class="team-link" href="{{ .link_url | relURL }}">
     <span class="headshots">
       {{ range hugo.Data.members }}
@@ -57,13 +58,6 @@
   {{ with .credit }}<figcaption>{{ . | safeHTML }}</figcaption>{{ end }}
 </figure>
 {{ end }}{{ end }}
-
-<section id="about" class="section">
-  <h2>{{ $h.about.heading }}</h2>
-  {{ range $h.about.paragraphs }}<p>{{ . }}</p>{{ end }}
-  {{ with $h.about.photo }}<img class="about-photo" src="{{ . | relURL }}" alt="{{ $h.about.photo_alt }}" width="1430" height="1035" loading="lazy">{{ end }}
-  <p class="muted">{{ $h.about.leaders }}</p>
-</section>
 
 <section id="data" class="section">
   <h2>{{ $h.data.heading }}</h2>

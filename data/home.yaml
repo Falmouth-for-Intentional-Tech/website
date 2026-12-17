@@ -38,10 +38,16 @@ hero:
 # in data/members.yaml, linking to the full Who We Are page.
 team:
   show: true           # false hides this section
-  heading: "Who we are"
-  # Text above the headshots. "" hides it.
-  intro: >-
-    We are a growing group of Falmouth parents, caregivers, educators, and community members asking Falmouth Public Schools to adopt a clear, research-based policy on screen time and technology in our schools. We are for the intentional use of technology, not the elimination of technology in the school system.
+  eyebrow: "Who we are"          # small label above the heading
+  heading: "You're not the only one thinking about this"
+  # Text above the headshots (one paragraph per entry).
+  paragraphs:
+    - >-
+      If you've argued about screens at bedtime, wondered why your elementary school student is bringing home a Chromebook, or felt like your kid is the only one without a phone... you're not the only one.
+    - >-
+      This group grew out of side conversations, and a growing appreciation that we share a lot of the same worries. So we got together to compare notes, read the research, and talk with our schools about what we find.
+    - >-
+      We are Falmouth parents, caregivers, educators, and community members asking Falmouth Public Schools to adopt a clear, research-based policy on screen time and technology in our schools. We are for the intentional use of technology, not the elimination of technology in the school system.
   link_label: "Meet our members"
   link_url: "who-we-are/"
 
@@ -60,18 +66,6 @@ quote:
     Whatever screen rules your family has, or doesn't have, you're welcome here. Most of us are figuring this out as we go.
 
   attribution: ""
-
-about:
-  heading: "You're not the only one thinking about this"
-  paragraphs:
-    - >-
-      If you've argued about screens at bedtime, wondered why your elementary school student is bringing home a Chromebook, or felt like your kid is the only one without a phone... you're not the only one.
-    - >-
-      This group grew out of side conversations, and a growing appreciation that we share a lot of the same worries. So, let's get together, compare notes, read the research, and talk with our schools about what we find.
-  # Photo shown under the paragraphs above. Set photo: "" to hide it.
-  photo: "img/woods-hole-bikes.jpg"
-  photo_alt: "Two kids on bikes looking out at the boats on the Woods Hole waterfront"
-  leaders: "Organized by volunteers from Falmouth families."   # TODO: names, optional
 
 # Partner strip at the top of the footer, on every page. Add or remove entries freely.
 partners:

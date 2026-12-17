@@ -34,9 +34,9 @@ enableRobotsTXT = true
   # Petition button on the home page (top, under the school asks, and bottom). Leave "" to hide it.
   petitionURL   = "https://www.fournorms.com/campaigns/falmouth-for-intentional-tech-petition-for-intentional-technology-use-in-falmouth-public-schools"
   petitionLabel = "Sign the petition"
-  # Survey button beside the petition button. TODO: paste the survey link here when it is ready.
-  # While this is "", the button shows only in the local preview (hugo server), never on the live site.
-  surveyURL     = ""
+  # Survey button beside the petition button. Set it to "" to hide the button on the live site
+  # (it still shows, without a link, in the local preview).
+  surveyURL     = "https://www.surveymonkey.com/r/WSK66XP"
   surveyLabel   = "Take our survey"
 
   # "Translate" links at the top of every page (Google Translate). Remove a block to drop a language.

@@ -5,7 +5,7 @@
 #
 #  name:  how they'd like to be listed (first name + last initial is fine)
 #  role:  optional, e.g. "Co-organizer", "Schools liaison". "" hides it.
-#  about: optional short line under the name, e.g. "Parent of a 2nd grader at Mullen-Hall". "" hides it.
+#  about: optional short line under the name, in the style "Parent of two" (no school names). "" hides it.
 #  photo: optional, a square-ish photo saved in static/img/members/, e.g. "img/members/jane.jpg".
 #         "" shows their initials in a circle instead.
 #  photo_alt: optional, describes the photo when it isn't of the person (e.g. a flower placeholder).
@@ -19,26 +19,26 @@
 
 - name: "Harriet Alexander"
   role: "Co-organizer"
-  about: "Mother of twin preschoolers"
+  about: ""
   photo: "img/members/member-1.jpg"
   bio: "Harriet moved to Falmouth from Arkansas in 2010 and fell in love with the town. She and her wife are raising their twins here, and with years of school ahead for both children, she is invested in the district's future. A computational scientist at Woods Hole Oceanographic Institution, she teaches computing to undergraduate and graduate students. She knows firsthand how computers can help learning, and, as more students turn to AI for answers, where they get in the way. In her free time she bikes around town with her family and works in her garden."
 
 - name: "Sarah Ambrose"
   role: "Co-organizer"
-  about: "Parent of two young children"
+  about: ""
   photo: "img/members/member-4.jpg"
   headshot: "img/members/member-4-head.jpg"
   bio: "Sarah moved to Falmouth from Canada and cares about public schools and the services that support families. She works in tech, helping software teams turn ideas into things people can use. As a mom of two young children, she hopes elementary school can be a place full of play, toys, books, games and time with other people, with less time spent on screens. When she’s not working or chasing after her kids, you can usually find her out and about in Falmouth or working in her garden. She joined Falmouth for Intentional Tech because she wants to help families ask questions, share ideas and work with our schools to find the best way forward."
 
 - name: "Nicholas Hanney"
   role: "Member"
-  about: "Parent of three"
+  about: ""
   photo: "img/members/member-6.jpg"
   bio: "Nick grew up in Falmouth and is a dad of three. He has worked as an operations engineer across many industries, including oil and gas, power generation and pharmaceuticals, and now runs his own real estate business. An avid outdoorsman, he enjoys all Cape Cod has to offer, from fishing and hunting to boating. Nick knows how much technology and AI will change the world, and he joined Falmouth for Intentional Tech to ensure all kids have a healthy balance of screen time and access to the technology that will shape their future."
 
 - name: "Cristina Holt"
   role: "Member"
-  about: "Parent of two at North Falmouth Elementary"
+  about: ""
   photo: "img/members/member-3.jpg"
   bio: "Cristina Holt washed ashore in Falmouth more than 10 years ago and is raising her family here. She runs operations for a local architecture firm and volunteers with VIPS and several other groups around town. She can often be found chatting on the beach, on the bike path, at the farm, anywhere. Those conversations led her to Falmouth for Intentional Tech, where she is helping turn shared concerns into action for the community."
 
@@ -51,33 +51,33 @@
 
 - name: "Sofia Ibarrarán-Viniegra"
   role: "Co-organizer"
-  about: "Parent of two"
+  about: ""
   photo: "img/members/member-7.jpg"
   bio: "Sofia has lived in Falmouth since 2014 and is a mom of two. She works as a project manager at Woods Hole Oceanographic Institution. She is passionate about learning and wants to make sure decisions are based on what is best for kids' learning, health and future."
 
 - name: "Matt Karl"
   role: "Member"
-  about: "Parent of a first grader"
+  about: ""
   photo: "img/members/member-9.jpg"
   bio: "Matt is a native Cape Codder who currently works as a software engineer. He started and ran a children's educational media company for eight years that frequently worked with PBS Kids, and has thought deeply about the quality of children's content. His work has been nominated for four Emmys and he has two technology-driven patents. Matt loves baking and watching TV with his kid, and works with cutting-edge AI technology on a daily basis. He advocates for no screens in classrooms through second grade and clear AI policies that protect children's data."
 
 - name: "Ilene Karnow"
   role: "Member"
-  about: "2026 Community Representative, North Falmouth Elementary School"
+  about: ""
   # Placeholder until we have a photo of Ilene. Hydrangeas from Unsplash (free license):
   # https://unsplash.com/photos/close-up-photo-of-blue-petaled-flower-qzoSJlPxS9k
   photo: "img/members/placeholder-flowers.jpg"
   photo_alt: "Blue hydrangeas"
-  bio: "Ilene is the Freshman Academy Leader at Greater Lawrence Technical School and a board member of the Massachusetts Association of Vocational Administrators. In Falmouth, Ilene serves on the board of the North Falmouth Village Association and has spent six years as treasurer of the Falmouth Cultural Council."
+  bio: "Ilene is the Freshman Academy Leader at Greater Lawrence Technical School and a board member of the Massachusetts Association of Vocational Administrators. In Falmouth, Ilene is the 2026 Community Representative for North Falmouth Elementary School, serves on the board of the North Falmouth Village Association, and has spent six years as treasurer of the Falmouth Cultural Council."
 
 - name: "Abigail Noble"
   role: "Member"
-  about: "Parent of a first grader"
+  about: ""
   photo: "img/members/member-8.jpg"
   bio: "Abigail has lived in Falmouth on and off since 2004 and now calls it her full-time home. She serves on two local boards and is a policy and data science consultant. She and her first grader love reading together for hours, traipsing through the woods geocaching, and playing family video games. She supports thoughtful and intentional policies on screen and AI use in schools, and informed choices at home."
 
 - name: "Katie Williamson"
   role: "Member"
-  about: "Parent of four"
+  about: ""
   photo: "img/members/member-2.jpg"
   bio: "Katie Williamson is a born-and-raised Falmouth mother of four and president of the Mullen-Hall PTO. She works as a pharmacy technician at Cape Cod Hospital, is a longtime runner who has completed the Falmouth Road Race many times, and is a member of Cape Cod Church. Katie can often be found walking the woods behind her house with her kids on the way to fish in the pond. She believes children belong outside in the early years, and that tech is best learned as a tool, used intentionally, once kids are old enough."

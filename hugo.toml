@@ -24,7 +24,7 @@ enableRobotsTXT = true
   signupURL     = ""                 # leave empty: Join buttons use the Four Norms group below
   # URL of the deployed Cloudflare Worker sign-up proxy (see worker/README.md), e.g.
   # "https://falmouth-for-intentional-tech-signup.<your-account>.workers.dev/api/supporters"
-  # While empty, Join buttons go to the Four Norms form instead of the on-site /join/ page.
+  # While empty, Join buttons go to the Four Norms form instead of the on-site form (Get Involved page).
   signupEndpoint = "https://falmouth-for-intentional-tech-signup.harriet-xander.workers.dev/api/supporters"
   signupLabel   = "Join Falmouth for Intentional Tech"
   # true: the Join form offers "Become a member" (Four Norms emails an account invite) or "Just send me updates".
@@ -80,12 +80,6 @@ enableRobotsTXT = true
     [menus.main.params]
       anchor = "top"      # top of the home page (banner and intro)
   [[menus.main]]
-    name = "The Data"
-    pageRef = "/"
-    weight = 2
-    [menus.main.params]
-      anchor = "data"
-  [[menus.main]]
     name = "Our Goals"
     pageRef = "/"
     weight = 3
@@ -116,6 +110,8 @@ enableRobotsTXT = true
     name = "Get Involved"
     pageRef = "/get-involved"
     weight = 8
+    [menus.main.params]
+      button = true       # shown as the red button in the menu
 
 [markup.goldmark.renderer]
   unsafe = true   # allows the small bits of HTML (cards) in Markdown pages

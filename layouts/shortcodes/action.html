@@ -1,0 +1,3 @@
+{{/* A petition or survey button, using the links in hugo.toml. Usage: {{< action "petition" >}} or {{< action "survey" >}} */}}
+{{- if eq (.Get 0) "petition" }}{{ with site.Params.petitionURL }}<div class="cta"><a class="btn" href="{{ . }}" target="_blank" rel="noopener">{{ site.Params.petitionLabel }} →</a></div>{{ end }}{{ end -}}
+{{- if eq (.Get 0) "survey" }}{{ with site.Params.surveyURL }}<div class="cta"><a class="btn btn-outline" href="{{ . }}" target="_blank" rel="noopener">{{ site.Params.surveyLabel }} →</a></div>{{ end }}{{ end -}}

@@ -60,6 +60,10 @@ Students in online sections did substantially worse than students in the same co
 **What this means for Falmouth:** The research points the same way: screen-heavy learning helps disadvantaged students less, and can harm them more. Students with the most needs benefit most from time with teachers.
 {{< /box >}}
 
+## What Massachusetts teens are telling us
+
+{{< teen-data >}}
+
 ## What other districts are doing
 
 ### The bigger picture

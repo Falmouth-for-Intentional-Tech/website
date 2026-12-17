@@ -11,4 +11,4 @@ lede: "We're Falmouth parents, caregivers and educators who started comparing no
 
 ## Join us
 
-Everyone is welcome, whatever screen rules your family has. There's no commitment beyond what you have time for. [Join the group](/join/) to hear about meetings and ways to help, or email us at {{< email >}}.
+Everyone is welcome, whatever screen rules your family has. There's no commitment beyond what you have time for. [Join the group]({{< relref "get-involved.md#join" >}}) to hear about meetings and ways to help, or email us at {{< email >}}.

@@ -1,0 +1,12 @@
+{{/* Teen survey numbers from data/teens.yaml. Usage: {{< teen-data >}} */}}
+{{ $d := hugo.Data.teens }}
+<p>{{ $d.intro }}</p>
+<div class="cards cards-4">
+  {{ range $d.cards }}
+  <div class="card stat-card">
+    <span class="stat-number">{{ .big }}</span>
+    <p>{{ .label }}</p>
+  </div>
+  {{ end }}
+</div>
+<p class="muted small">{{ $d.source }}{{ with $d.pdf_url }} <a href="{{ . }}">Full results (PDF) →</a>{{ end }}</p>

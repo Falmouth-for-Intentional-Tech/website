@@ -1,0 +1,15 @@
+# Teen survey numbers shown on the Evidence page. The heading is in content/evidence.md.
+intro: >-
+  Massachusetts high schoolers answered CDC's 2025 Youth Risk Behavior Survey.
+  These are statewide numbers. We'd love to add Falmouth data as it becomes available.
+cards:
+  - big: "81%"
+    label: "use social media several times a day"
+  - big: "Only 26%"
+    label: "get 8+ hours of sleep on a school night"
+  - big: "28%"
+    label: "felt sad or hopeless almost every day for 2+ weeks in the past year"
+  - big: "1 in 9"
+    label: "were bullied electronically in the past year"
+source: "Source: CDC Youth Risk Behavior Survey, Massachusetts high school students, 2025 (YRBS Explorer)."
+pdf_url: ""                          # optional link to full results

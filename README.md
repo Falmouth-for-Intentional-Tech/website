@@ -15,7 +15,7 @@ Almost everything is in **`hugo.toml`**:
 | `params.partners` | Partner orgs listed in the footer, About, and Resources pages |
 | `menus.main` | Header and footer navigation. Entries with `params.anchor` jump to a home-page section. |
 
-**Home page text** (hero, stat, quote, About, The Data, Our Goals, closing) is in **`data/home.yaml`**. The home page is one long page with `#about`, `#data`, and `#goals` sections, linked from the nav.
+**Home page text** (hero, stat, quote, Who we are, Our Goals, closing) is in **`data/home.yaml`**. The home page is one long page with `#who-we-are` and `#goals` sections. The teen survey numbers on the Evidence page are in **`data/teens.yaml`**.
 
 Other pages (Classroom Tech, Events, Resources, Get Involved) live in `content/*.md` as plain Markdown. Colours are at the top of `static/css/style.css`.
 
@@ -29,7 +29,7 @@ Shortcodes you can drop into any page:
 
 The group hub on Four Norms is **Falmouth for Intentional Tech** (URL slug `falmouth-for-intentional-tech`, under the `turning-life-on` organization). Settings are in `hugo.toml`.
 
-* **On-site sign-up form (`/join/`):** it posts to a small Cloudflare Worker in `worker/`, which adds people to the group through the Four Norms API. The API key stays in Cloudflare and is never put in this repo. Setup and testing are in **`worker/README.md`**.
+* **On-site sign-up form (Get Involved page; `/join/` forwards to it):** it posts to a small Cloudflare Worker in `worker/`, which adds people to the group through the Four Norms API. The API key stays in Cloudflare and is never put in this repo. Setup and testing are in **`worker/README.md`**.
   * Until `signupEndpoint` is set, every Join button links to the Four Norms form instead, so the site works either way.
 * **Petitions/pledges and events** appear on the page through Four Norms' embed widgets (`actionsEmbed`, `eventsEmbed`). Adjust `embedHeight` to suit.
 

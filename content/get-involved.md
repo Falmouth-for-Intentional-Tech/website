@@ -1,26 +1,37 @@
 ---
 title: Get Involved
 browser_title: Get Involved
-description: "Ways to help Falmouth for Intentional Tech: join the group, sign petitions and pledges, and talk with Falmouth schools about classroom tech."
+description: "Ways to help Falmouth for Intentional Tech: sign the petition, complete the survey, spread the word, and join us."
 ---
 
-## 1. Join the group
+## 1. Sign the petition
 
-Create a free account and join our local group. That's where we keep the member list, send updates, and coordinate. Signing up there makes sure you hear about meetings and actions.
+We're asking Falmouth Public Schools to adopt a clear, research-based screen time policy that supports intentional technology use while protecting learning, sleep, and time for hands-on activities and play. The petition builds on the district's phone policy and calls attention to the potential for screen-heavy learning to leave disadvantaged students further behind.
 
-{{< fournorms >}}
+{{< action "petition" >}}
 
-## 2. Spread the word
+## 2. Complete the survey
+
+This survey gathers input from parents and caregivers on classroom technology use to share with the district. It takes about 3 minutes, and responses are anonymous.
+
+{{< action "survey" >}}
+
+## 3. Spread the word
 
 - Forward this site to one family who cares about screen time and classroom tech.
 - Ask your PTO/PTA to share it in their newsletter.
 - Bring a friend to the next meeting.
 
-## 3. Come to a meeting
-<p class="note">We're currently planning meetings and events. Check back soon, or <a href="{{< relref "join" >}}">join the group</a> to receive updates when dates are announced.</p>
+## 4. Join us and participate {#join}
 
-See [Events]({{< relref "events" >}}) for the next one. No prep needed.
+Sign up to hear about meetings, events and ways to help. It's free, and you can unsubscribe any time.
 
-## 4. Help out
+{{< signup-form >}}
 
-We're always looking for people to help with outreach, research summaries, events, and talking with schools. Email us at {{< email >}}.
+We're planning our next meetings and events now, and we'll email you when dates are announced. You can also check [Events]({{< relref "events" >}}). No prep needed.
+
+We're always looking for help with outreach, research summaries, events, and talking with schools. We know everyone is busy, so participate in whatever way fits your schedule. Email us at {{< email >}}.
+
+{{< box title="What's Four Norms?" class="tint narrow" >}}
+We maintain our member list on <a href="https://www.fournorms.com/" target="_blank" rel="noopener">Four Norms</a>. Four Norms is a free website that hundreds of parent groups across the country use to organize. This is where we will post our events, letters, and petitions.
+{{< /box >}}

@@ -7,6 +7,7 @@
 #  about: optional short line under the name, e.g. "Parent of a 2nd grader at Mullen-Hall". "" hides it.
 #  photo: optional, a square-ish photo saved in static/img/members/, e.g. "img/members/jane.jpg".
 #         "" shows their initials in a circle instead.
+#  photo_alt: optional, describes the photo when it isn't of the person (e.g. a flower placeholder).
 #  headshot: optional, a closer crop of the face for the tiny home page photos. Uses photo if missing.
 #  bio:   2–3 sentences, written in the third person (e.g. "Sam has lived in Falmouth since…").
 #
@@ -55,7 +56,10 @@
 - name: "Ilene Karnow"
   role: "Member"
   about: "2026 Community Representative, North Falmouth Elementary School"
-  photo: ""
+  # Placeholder until we have a photo of Ilene. Hydrangeas from Unsplash (free license):
+  # https://unsplash.com/photos/close-up-photo-of-blue-petaled-flower-qzoSJlPxS9k
+  photo: "img/members/placeholder-flowers.jpg"
+  photo_alt: "Blue hydrangeas"
   bio: "Ilene is the Freshman Academy Leader at Greater Lawrence Technical School and a board member of the Massachusetts Association of Vocational Administrators. In Falmouth, Ilene serves on the board of the North Falmouth Village Association and has spent six years as treasurer of the Falmouth Cultural Council."
 
 - name: "Forrest Horton"

@@ -3,7 +3,7 @@
   {{ range hugo.Data.members }}
   <div class="card member">
     {{ if .photo }}
-    <img class="member-photo" src="{{ .photo | relURL }}" alt="Photo of {{ .name }}" width="160" height="160" loading="lazy">
+    <img class="member-photo" src="{{ .photo | relURL }}" alt="{{ .photo_alt | default (printf "Photo of %s" .name) }}" width="160" height="160" loading="lazy">
     {{ else }}
     {{ $initials := "" }}{{ range first 2 (split .name " ") }}{{ $initials = printf "%s%s" $initials (substr . 0 1) }}{{ end }}
     <span class="member-photo member-initials" aria-hidden="true">{{ $initials | upper }}</span>

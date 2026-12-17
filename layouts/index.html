@@ -87,6 +87,7 @@
     {{ end }}
   </div>
   {{ with $h.goals.schools_credit }}<p class="muted small">{{ . | markdownify }}</p>{{ end }}
+  {{ with site.Params.petitionURL }}<div class="cta"><a class="btn" href="{{ . }}" target="_blank" rel="noopener">{{ site.Params.petitionLabel }} →</a></div>{{ end }}
   {{ end }}
   {{ with $h.goals.cards }}
   <h3 class="learn-heading">{{ $h.goals.community_heading }}</h3>

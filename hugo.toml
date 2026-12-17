@@ -31,7 +31,7 @@ enableRobotsTXT = true
   # false: everyone who signs up is added as a supporter (updates only, no invite email), and the
   # "Just send me updates" buttons are hidden. Turned off Dec 2026 while invite emails were having problems.
   memberInvites = false
-  # Petition button on the home page (top and bottom). Leave "" to hide it.
+  # Petition button on the home page (top, under the school asks, and bottom). Leave "" to hide it.
   petitionURL   = "https://www.fournorms.com/campaigns/falmouth-for-intentional-tech-petition-for-intentional-technology-use-in-falmouth-public-schools"
   petitionLabel = "Sign the petition"
   # Survey button beside the petition button. TODO: paste the survey link here when it is ready.

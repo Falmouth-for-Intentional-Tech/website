@@ -336,3 +336,14 @@ section[id] { scroll-margin-top: 1rem; }
 @media (max-width: 640px) {
   .partner-strip-list { grid-template-columns: 1fr; }
 }
+
+/* Petition and survey popup (layouts/partials/popup.html) */
+.ask-popup { width: min(92vw, 30rem); border: none; border-top: 5px solid var(--accent-bright); border-radius: 16px; padding: 1.8rem 1.6rem 1.2rem; background: var(--card); color: var(--ink); box-shadow: 0 20px 50px rgba(20, 30, 45, .3); text-align: center; }
+.ask-popup::backdrop { background: rgba(28, 40, 58, .55); }
+.ask-popup h2 { margin: .4rem 2rem .6rem; font-size: 1.4rem; }
+.ask-popup p { margin: 0 0 1.2rem; }
+.ask-popup-buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem; }
+.ask-popup-close { position: absolute; top: .6rem; right: .7rem; width: 2.2rem; height: 2.2rem; border: none; background: none; font-size: 1.6rem; line-height: 1; color: var(--muted); cursor: pointer; border-radius: 50%; }
+.ask-popup-close:hover { background: var(--tint-soft); color: var(--ink); }
+.ask-popup-later { display: block; margin: 1rem auto 0; border: none; background: none; font: inherit; font-size: .9rem; color: var(--muted); text-decoration: underline; cursor: pointer; }
+@media (max-width: 480px) { .ask-popup-buttons .btn { flex: 1 1 100%; text-align: center; } }

@@ -1,0 +1,15 @@
+{{- /* Petition and survey popup. Settings: [params.popup] in hugo.toml. Script: static/js/popup.js */ -}}
+{{- $p := site.Params.popup -}}
+{{- if and $p $p.enabled (or site.Params.petitionURL site.Params.surveyURL) (not (in ($p.skipPages | default slice) .RelPermalink)) }}
+<dialog id="ask-popup" class="ask-popup" aria-labelledby="ask-popup-title" data-delay="{{ $p.delaySeconds | default 3 }}" data-days-hidden="{{ $p.daysHidden | default 14 }}" data-days-done="{{ $p.daysDone | default 90 }}">
+  <button type="button" class="ask-popup-close" data-close aria-label="Close">×</button>
+  <h2 id="ask-popup-title">{{ $p.heading }}</h2>
+  <p>{{ $p.text }}</p>
+  <div class="ask-popup-buttons">
+    {{ with site.Params.petitionURL }}<a class="btn" href="{{ . }}" target="_blank" rel="noopener" data-done>{{ site.Params.petitionLabel }} →</a>{{ end }}
+    {{ with site.Params.surveyURL }}<a class="btn btn-outline" href="{{ . }}" target="_blank" rel="noopener" data-done>{{ site.Params.surveyLabel }} →</a>{{ end }}
+  </div>
+  <button type="button" class="ask-popup-later" data-close>Maybe later</button>
+</dialog>
+<script src="{{ "js/popup.js" | relURL }}" defer></script>
+{{- end }}

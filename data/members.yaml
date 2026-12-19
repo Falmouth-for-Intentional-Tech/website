@@ -64,11 +64,9 @@
 - name: "Ilene Karnow"
   role: "Member"
   about: ""
-  # Placeholder until we have a photo of Ilene. Hydrangeas from Unsplash (free license):
-  # https://unsplash.com/photos/close-up-photo-of-blue-petaled-flower-qzoSJlPxS9k
-  photo: "img/members/placeholder-flowers.jpg"
-  photo_alt: "Blue hydrangeas"
-  bio: "Ilene was the Freshman Academy Leader at Greater Lawrence Technical School and retired to North Falmouth in 2009. She is a board member of the Massachusetts Association of Vocational Administrators. In Falmouth, Ilene is the 2026 Community Representative for North Falmouth Elementary School, serves on the board of the North Falmouth Village Association, and has spent six years as treasurer of the Falmouth Cultural Council."
+  photo: "img/members/member-10.jpg"
+  headshot: "img/members/member-10-head.jpg"
+  bio: "Ilene has called Falmouth home since 2009, after commuting from Andover on weekends for 16 years. Her career in Career and Technical Education and service with the Massachusetts Association of Vocational Administrators shaped her passion for connecting academics with hands-on learning. She serves as the 2026 Community Representative for North Falmouth Elementary School, sits on the North Falmouth Village Association board, and has been Treasurer of the Falmouth Cultural Council for six years. In her free time, she volunteers at Pariah Dog Farm and Farming Falmouth and enjoys spinning wool and weaving."
 
 - name: "Abigail Noble"
   role: "Member"

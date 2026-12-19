@@ -21,12 +21,14 @@ field_photo:
 hero:
   eyebrow: "Falmouth, MA"
   heading: "Room to grow up."          # TODO: your slogan
-  # Opening paragraphs under the heading (one per entry).
+  # Opening paragraphs under the heading (one per entry). The last one is shown in red as an invitation.
   paragraphs:
     - >-
      What does technology look like in Falmouth classrooms, and what do our kids gain from it? 
     - >-
-     Falmouth for Intentional Tech is asking Falmouth Public Schools these questions. We believe technology has a place in school, and we want its use to be intentional, matched to age, and tied to a clear purpose.  
+     Falmouth for Intentional Tech is asking Falmouth Public Schools these questions. We believe technology has a place in school, and we want its use to be intentional, matched to age, and tied to a clear purpose.
+    - >-
+      Falmouth Public Schools and its teachers are already making meaningful progress on many of these same priorities. We’re grateful to the educators and administrators leading the way. This group is here to support their efforts and build on that momentum together.
     - >-
       Whether you are a parent, grandparent, teacher, or neighbor, join the conversation.
 

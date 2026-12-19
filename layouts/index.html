@@ -4,7 +4,7 @@
 <section class="hero">
   <p class="eyebrow">{{ $h.hero.eyebrow }}</p>
   <h1>{{ $h.hero.heading }}</h1>
-  {{ with $h.hero.paragraphs }}{{ range . }}<p class="tagline">{{ . }}</p>{{ end }}{{ else }}<p class="tagline">{{ $h.hero.text }}</p>{{ end }}
+  {{ with $h.hero.paragraphs }}{{ $last := sub (len .) 1 }}{{ range $i, $p := . }}<p class="tagline{{ if and (eq $i $last) (gt $last 0) }} tagline-invite{{ end }}">{{ $p }}</p>{{ end }}{{ else }}<p class="tagline">{{ $h.hero.text }}</p>{{ end }}
   <div class="cta">
     {{ with site.Params.petitionURL }}<a class="btn" href="{{ . }}" target="_blank" rel="noopener">{{ site.Params.petitionLabel }} →</a>{{ end }}
     {{ if or site.Params.surveyURL hugo.IsServer }}<a class="btn btn-outline" href="{{ site.Params.surveyURL | default "#" }}"{{ if site.Params.surveyURL }} target="_blank" rel="noopener"{{ end }}>{{ site.Params.surveyLabel }} →</a>{{ end }}

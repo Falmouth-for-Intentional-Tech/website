@@ -72,6 +72,7 @@ nav a.active, nav a:hover { color: var(--ink); }
 
 
 .tagline { font-size: 1.2rem; color: var(--muted); max-width: 36em; }
+.tagline-invite { color: var(--accent); font-weight: 600; }   /* last opening paragraph on the home page */
 
 /* Cards */
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin: 1.5rem 0; }

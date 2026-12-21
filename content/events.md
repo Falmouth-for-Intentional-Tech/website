@@ -3,21 +3,17 @@ title: Events
 description: "Upcoming meetings and events from Falmouth for Intentional Tech, a group of Falmouth, MA families working on screens and kids."
 ---
 
-<!-- Add new events at the top. Copy a block and edit it. -->
+<!-- Events are listed in data/events.yaml. Each one drops off the day after its date. -->
 
 ## Upcoming events
 
-<p class="note">We're currently planning meetings and events. Check back soon, or <a href="{{< relref "get-involved.md#join" >}}">join the group</a> to receive updates when dates are announced.</p>
+All Falmouth families and educators are welcome, and no prep is needed.
+
+{{< events >}}
+
+[Join the group]({{< relref "get-involved.md#join" >}}) and we'll email you when new dates are announced.
 
 {{< fournorms-embed "events" >}}
-
-## Next meeting
-
-**Date:** TBD
-**Time:** TBD
-**Where:** TBD (Falmouth)
-
-Open to all Falmouth families and educators. RSVP and reminders are handled through our Four Norms hub:
 
 {{< fournorms >}}
 

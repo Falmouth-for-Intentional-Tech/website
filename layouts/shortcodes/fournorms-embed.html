@@ -1,11 +1,13 @@
 {{/* Usage: {{< fournorms-embed "actions" >}} or {{< fournorms-embed "events" >}}
+     "events" shows only when Four Norms lists at least one event (count refreshed daily by the GitHub Action).
      Shows the Four Norms widget inline. URLs/height in hugo.toml [params.fournorms]. */}}
 {{ $kind := .Get 0 | default "actions" }}
 {{ $fn := site.Params.fournorms }}
 {{ $src := cond (eq $kind "events") $fn.eventsEmbed $fn.actionsEmbed }}
-{{ with $src }}
+{{ $count := 0 }}{{ with hugo.Data.fournorms }}{{ $count = .events_count | default 0 }}{{ end }}
+{{ if or (ne $kind "events") (gt $count 0) }}{{ with $src }}
 <div class="fn-embed">
   <iframe src="{{ . }}" title="Falmouth for Intentional Tech {{ $kind }} (Four Norms)" allow="clipboard-write"
-          width="100%" height="{{ $fn.embedHeight | default 1200 }}" frameborder="0" loading="lazy" style="border: none;"></iframe>
+          width="100%" height="{{ cond (eq $kind "events") 700 ($fn.embedHeight | default 1200) }}" frameborder="0" loading="lazy" style="border: none;"></iframe>
 </div>
-{{ end }}
+{{ end }}{{ end }}

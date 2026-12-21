@@ -1,0 +1,10 @@
+# Events shown on the Get Involved page ("Come to an event"), soonest first.
+# Each one disappears by itself the day after its date. To add one, copy a block and edit it.
+- date: "2027-01-06"          # year-month-day
+  time: "9:30–11:30 AM"
+  title: "Falmouth for Intentional Tech meeting"
+  place: "Bay Meeting Room, Falmouth Public Library"
+  address: "300 Main Street, Falmouth"
+  note: "No registration needed."
+  url: "https://falmouthpubliclibrary.assabetinteractive.com/calendar/falmouth-fit-falmouth-for-intentional-technology-2/"
+  url_label: "See details and add to your calendar"

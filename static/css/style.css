@@ -348,3 +348,7 @@ section[id] { scroll-margin-top: 1rem; }
 .ask-popup-close:hover { background: var(--tint-soft); color: var(--ink); }
 .ask-popup-later { display: block; margin: 1rem auto 0; border: none; background: none; font: inherit; font-size: .9rem; color: var(--muted); text-decoration: underline; cursor: pointer; }
 @media (max-width: 480px) { .ask-popup-buttons .btn { flex: 1 1 100%; text-align: center; } }
+
+/* Events */
+.event { max-width: 640px; margin: 1rem 0 1.2rem; }
+.event h3 { margin-top: .4rem; }

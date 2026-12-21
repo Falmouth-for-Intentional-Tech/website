@@ -31,23 +31,23 @@
 <section id="goals" class="section">
   <h2>{{ $h.goals.heading }}</h2>
   {{ with $h.goals.intro }}<p>{{ . }}</p>{{ end }}
-  <details class="asks"{{ if $h.goals.show_status }} open{{ end }}>
-    <summary>{{ $h.goals.schools_heading }}</summary>
+  <div class="asks">
+    {{ with $h.goals.asks_hint }}<p class="muted small">{{ . }}</p>{{ end }}
     {{ if $h.goals.show_status }}<ul class="status-key" aria-label="Key">
       {{ range $k := slice "done" "progress" "todo" }}<li><span class="dot dot-{{ $k }}" aria-hidden="true"></span>{{ index $h.goals.statuses $k }}</li>{{ end }}
     </ul>{{ end }}
-    <div class="grid grid-1">
+    <div class="ask-list">
       {{ range $h.goals.asks }}
-      <div class="box box-row">
-        <div class="box-head"><h3>{{ .title }}</h3></div>
-        <div class="box-body">{{ if $h.goals.show_status }}<ul class="status-list">{{ range .points }}{{ $label := index $h.goals.statuses .status }}<li><span class="dot dot-{{ .status }}" role="img" aria-label="{{ $label }}" title="{{ $label }}"></span><span>{{ .text | markdownify }}{{ with .note }}<span class="status-note">{{ . | markdownify }}</span>{{ end }}</span></li>{{ end }}</ul>
+      <details class="ask"{{ if $h.goals.show_status }} open{{ end }}>
+        <summary><h3>{{ .title }}</h3></summary>
+        <div class="ask-body">{{ if $h.goals.show_status }}<ul class="status-list">{{ range .points }}{{ $label := index $h.goals.statuses .status }}<li><span class="dot dot-{{ .status }}" role="img" aria-label="{{ $label }}" title="{{ $label }}"></span><span>{{ .text | markdownify }}{{ with .note }}<span class="status-note">{{ . | markdownify }}</span>{{ end }}</span></li>{{ end }}</ul>
         {{- else }}<ul>{{ range .points }}<li>{{ .text | markdownify }}</li>{{ end }}</ul>{{ end }}</div>
-      </div>
+      </details>
       {{ end }}
     </div>
     {{ if $h.goals.show_status }}<p class="muted small">{{ $h.goals.status_note | markdownify }}</p>{{ end }}
     {{ with $h.goals.schools_credit }}<p class="muted small">{{ . | markdownify }}</p>{{ end }}
-  </details>
+  </div>
   {{ partial "sign-or-survey.html" . }}
 </section>
 

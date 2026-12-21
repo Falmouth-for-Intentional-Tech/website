@@ -84,8 +84,8 @@ goals:
   heading: "The next step for Falmouth"
   intro: >-
     The petition asks the district to build on what it has started with a clear, research-based screen time policy: one that supports intentional use of technology while protecting learning, sleep, and time for hands-on activities and play. We believe kids learn best from great teachers, and we want to back them up.
-  # The asks below are shown as rows. Markdown is allowed in the points.
-  schools_heading: "See everything we're asking for"
+  # The titles below always show; each one opens to its points. Markdown is allowed in the points.
+  asks_hint: "Select any goal to see the specifics."     # "" hides it
   schools_credit: "Adapted from [Schools Beyond Screens](https://schoolsbeyondscreens.com/reform-proposals)."
   # OPTION, off for now: colored status dots on each ask (green, yellow, red), with a key and short notes.
   # Change to true to show them. Each ask's status (done, progress or todo) and note are kept below.

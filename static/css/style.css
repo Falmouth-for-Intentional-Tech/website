@@ -355,7 +355,19 @@ section[id] { scroll-margin-top: 1rem; }
 .not-ready { margin: -.4rem 0 0; font-size: 1.05rem; }
 .not-ready a { font-weight: 600; }
 .asks { margin: 1.2rem 0; }
-.asks summary { cursor: pointer; font-weight: 600; color: var(--accent); }
+.asks > .muted { margin: 0 0 .6rem; }
+.ask-list { display: grid; gap: .6rem; margin-bottom: .8rem; }
+.ask { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--accent-bright); border-radius: var(--radius); }
+.ask summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .95rem 1.2rem; cursor: pointer; list-style: none; border-radius: var(--radius); }
+.ask summary::-webkit-details-marker { display: none; }
+.ask summary h3 { margin: 0; font-size: 1.1rem; }
+.ask summary::after { content: ""; flex: none; width: .55rem; height: .55rem; margin: -.25rem .2rem 0 0; border: solid var(--accent); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.ask[open] summary::after { margin-top: .25rem; transform: rotate(-135deg); }
+.ask summary:hover h3 { color: var(--accent); }
+.ask summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.ask-body { padding: 0 1.2rem 1rem; }
+.ask-body ul { margin: 0; padding-left: 1.2rem; }
+.ask-body li + li { margin-top: .4rem; }
 .hero h1 { text-wrap: balance; max-width: none; font-size: clamp(2.1rem, 4.6vw, 2.65rem); }
 
 /* Home page: status dots on what we're asking for (only when show_status is true in data/home.yaml) */
@@ -365,7 +377,7 @@ section[id] { scroll-margin-top: 1rem; }
 .dot-todo { background: #d3262c; border-color: #d3262c; }
 .status-key { list-style: none; display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; padding: 0; margin: 1rem 0 0; font-size: .92rem; font-weight: 600; }
 .status-key li { display: flex; align-items: center; gap: .5rem; }
-.box ul.status-list { list-style: none; padding: 0; }
+.ask-body ul.status-list { list-style: none; padding: 0; }
 .status-list li { display: flex; gap: .65rem; margin-bottom: .6rem; }
 .status-list .dot { margin-top: .42rem; }
 .status-note { display: block; font-size: .88rem; color: var(--muted); }

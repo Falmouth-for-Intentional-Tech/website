@@ -71,7 +71,7 @@ enableRobotsTXT = true
 
   # Popup asking visitors to sign the petition and take the survey (uses the petition and survey links above).
   [params.popup]
-    enabled      = true
+    enabled      = false
     heading      = "Two ways you can help today"
     text         = "We're asking Falmouth Public Schools for a clear, research-based policy on screen time and technology. Sign our petition and share your family's experience in our anonymous 3-minute survey."
     delaySeconds = 1                  # wait this long after the page opens
@@ -90,17 +90,14 @@ enableRobotsTXT = true
     [menus.main.params]
       anchor = "top"      # top of the home page (banner and intro)
   [[menus.main]]
-    name = "Our Goals"
+    name = "What's Happening"
     pageRef = "/"
     weight = 3
     [menus.main.params]
-      anchor = "goals"
+      anchor = "happening"
+  # Classroom Tech is out of the menu in this version; Why It Matters links to it.
   [[menus.main]]
-    name = "Classroom Tech"
-    pageRef = "/classroom-tech"
-    weight = 4
-  [[menus.main]]
-    name = "Evidence"
+    name = "Why It Matters"
     pageRef = "/evidence"
     weight = 5
   [[menus.main]]

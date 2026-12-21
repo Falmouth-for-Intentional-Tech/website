@@ -348,3 +348,24 @@ section[id] { scroll-margin-top: 1rem; }
 .ask-popup-close:hover { background: var(--tint-soft); color: var(--ink); }
 .ask-popup-later { display: block; margin: 1rem auto 0; border: none; background: none; font: inherit; font-size: .9rem; color: var(--muted); text-decoration: underline; cursor: pointer; }
 @media (max-width: 480px) { .ask-popup-buttons .btn { flex: 1 1 100%; text-align: center; } }
+
+/* Home page: what's happening in Falmouth, Massachusetts and nationwide */
+.news h3 { margin-top: .4rem; }
+.news-source { font-size: .82rem; color: var(--muted); }
+.not-ready { margin: -.4rem 0 0; font-size: 1.05rem; }
+.not-ready a { font-weight: 600; }
+.asks { margin: 1.2rem 0; }
+.asks summary { cursor: pointer; font-weight: 600; color: var(--accent); }
+.hero h1 { text-wrap: balance; max-width: none; font-size: clamp(2.1rem, 4.6vw, 2.65rem); }
+
+/* Home page: status dots on what we're asking for (only when show_status is true in data/home.yaml) */
+.dot { flex: none; display: inline-block; width: .8rem; height: .8rem; border-radius: 50%; border: 2px solid; }
+.dot-done { background: #2f7d4f; border-color: #2f7d4f; }
+.dot-progress { background: #f2b91d; border-color: #d99e0b; }
+.dot-todo { background: #d3262c; border-color: #d3262c; }
+.status-key { list-style: none; display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; padding: 0; margin: 1rem 0 0; font-size: .92rem; font-weight: 600; }
+.status-key li { display: flex; align-items: center; gap: .5rem; }
+.box ul.status-list { list-style: none; padding: 0; }
+.status-list li { display: flex; gap: .65rem; margin-bottom: .6rem; }
+.status-list .dot { margin-top: .42rem; }
+.status-note { display: block; font-size: .88rem; color: var(--muted); }

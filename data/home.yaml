@@ -19,16 +19,16 @@ field_photo:
   credit: ""
 
 hero:
-  eyebrow: "Falmouth, MA"
-  heading: "Room to grow up."          # TODO: your slogan
+  eyebrow: "Room to grow up"
+  heading: "Schools are rethinking screens. <br>Let's help Falmouth take the next step."   # <br> starts a new line
   # Opening paragraphs under the heading (one per entry). The last one is shown in red as an invitation.
   paragraphs:
     - >-
-     What does technology look like in Falmouth classrooms, and what do our kids gain from it? 
+      What does technology look like in Falmouth classrooms, and what do our kids gain from it?
     - >-
-     Falmouth for Intentional Tech is asking Falmouth Public Schools these questions. We believe technology has a place in school, and we want its use to be intentional, matched to age, and tied to a clear purpose.
+      Falmouth Public Schools and its teachers are already making meaningful progress on these questions. We’re grateful to the educators and administrators leading the way.
     - >-
-      Falmouth Public Schools and its teachers are already making meaningful progress on many of these same priorities. We’re grateful to the educators and administrators leading the way. This group is here to support their efforts and build on that momentum together.
+      Falmouth for Intentional Tech is here to support their efforts and build on that progress. We believe technology has a place in school, and we want its use to be intentional, matched to age, and tied to a clear purpose.
     - >-
       Whether you are a parent, grandparent, teacher, or neighbor, join the conversation.
 
@@ -81,49 +81,70 @@ partners:
     logo: "img/partners/schools-beyond-screens.png"
 
 goals:
-  heading: "What we're working toward"
+  heading: "The next step for Falmouth"
   intro: >-
-    We believe kids learn best from great teachers. Teachers know our kids best, and we want to back them up and work with them and the district on how classrooms use technology.
+    The petition asks the district to build on what it has started with a clear, research-based screen time policy: one that supports intentional use of technology while protecting learning, sleep, and time for hands-on activities and play. We believe kids learn best from great teachers, and we want to back them up.
   # The asks below are shown as rows. Markdown is allowed in the points.
-  schools_heading: "What we're asking Falmouth schools for"
+  schools_heading: "See everything we're asking for"
   schools_credit: "Adapted from [Schools Beyond Screens](https://schoolsbeyondscreens.com/reform-proposals)."
+  # OPTION, off for now: colored status dots on each ask (green, yellow, red), with a key and short notes.
+  # Change to true to show them. Each ask's status (done, progress or todo) and note are kept below.
+  # Have someone check the statuses first: they come from the 2026–27 handbooks and local news, Dec 2026.
+  show_status: false
+  statuses:
+    done: "Done"
+    progress: "In progress"
+    todo: "Not started"
+  status_note: "Our reading of the district's 2026–27 student handbooks and local news, as of December 2026. “Not started” means we haven't found a written policy yet. See something we should update? [Let us know](/get-involved/)."
   asks:
     - title: "Safer devices and apps"
       points:
-        - "Block student access to YouTube, as well as all gaming, video-streaming and social media, on student devices."
-        - "Require all apps used for instruction or on school-issued devices to be ad-free."
-        - "Disable student access to any generative AI tools, apps, websites and software on all school-issued devices until this technology has been proven safe, legal and effective, and until age-appropriate guidelines are established."
-        - "Require explicit parental consent for each app that collects data, per FTC guidelines on COPPA."
+        - text: "Block student access to YouTube, as well as all gaming, video-streaming and social media, on student devices."
+          status: progress
+          note: "District policy bars social networking sites on district devices, and games unless staff assign them for learning. It doesn't mention YouTube or video streaming."
+        - text: "Require all apps used for instruction or on school-issued devices to be ad-free."
+          status: todo
+        - text: "Disable student access to any generative AI tools, apps, websites and software on all school-issued devices until this technology has been proven safe, legal and effective, and until age-appropriate guidelines are established."
+          status: progress
+          note: "Falmouth High students need a teacher's permission to use AI tools. The K–8 handbooks don't mention AI."
+        - text: "Require explicit parental consent for each app that collects data, per FTC guidelines on COPPA."
+          status: progress
+          note: "Families sign a digital use form every year, but it isn't app by app."
     - title: "Screen-free parts of the day"
       points:
-        - "Prohibit all student device use during passing periods, lunch and recess."
-        - "Prohibit screen time from being used as a reward, incentive or behavioral reinforcement for students."
-        - "Prioritize paper, books and offline homework, especially in elementary school."
+        - text: "Prohibit all student device use during passing periods, lunch and recess."
+          status: progress
+          note: "Personal devices are put away from bell to bell in grades K–8. The rule doesn't cover school Chromebooks."
+        - text: "Prohibit screen time from being used as a reward, incentive or behavioral reinforcement for students."
+          status: todo
+        - text: "Prioritize paper, books and offline homework, especially in elementary school."
+          status: todo
     - title: "Transparency and choice for families"
       points:
-        - "Be transparent about technology use in schools, both on devices and in teacher-led instruction."
-        - "Create clear pathways for parents and students who wish to opt out of device-based instruction, without penalty or reprisal, and provide low-tech alternatives."
-        - "Require all EdTech products to meet independent standards for efficacy, and to prove that any benefits outweigh potential risks."
+        - text: "Be transparent about technology use in schools, both on devices and in teacher-led instruction."
+          status: todo
+        - text: "Create clear pathways for parents and students who wish to opt out of device-based instruction, without penalty or reprisal, and provide low-tech alternatives."
+          status: todo
+        - text: "Require all EdTech products to meet independent standards for efficacy, and to prove that any benefits outweigh potential risks."
+          status: todo
     - title: "Fewer devices in the early grades"
       points:
-        - "Eliminate individual devices for K–2."
-        - "Eliminate 1:1 device use for grades 3–8, with limited device use through a computer cart or lab model where it is appropriate for the curriculum."
-        - "Set daily and weekly screen time limits by grade, with the lowest limits for the youngest students."
+        - text: "Eliminate individual devices for K–2."
+          status: progress
+          note: "In 2023, the district stopped sending Chromebooks home daily with kindergartners, and limited it in grades 1 and 2."
+        - text: "Eliminate 1:1 device use for grades 3–8, with limited device use through a computer cart or lab model where it is appropriate for the curriculum."
+          status: todo
+        - text: "Set daily and weekly screen time limits by grade, with the lowest limits for the youngest students."
+          status: todo
 
-# Link cards shown right after "What we're working toward".
+# Link card near the bottom of the home page.
 learn:
-  heading: "Learn more"
+  heading: "Why it matters"
   cards:
-    - eyebrow: "Classroom Tech"
-      title: "The questions we're asking the district"
-      text: "What we still don't know about screen time in Falmouth classrooms, and how the district's approach compares with the research."
-      page: "/classroom-tech"
-      label: "See the questions"
-    - eyebrow: "The Evidence"
-      title: "The research and what other districts are doing"
-      text: "What studies have found, a five-minute Senate testimony worth watching, and what Cambridge, LA, Worcester and Boston are doing."
+    - title: "The research behind the changes"
+      text: "What studies have found about screens and learning, which students are most affected, and what Massachusetts teens are telling us."
       page: "/evidence"
-      label: "See the evidence"
+      label: "Read why it matters"
 
 closing:
   heading: "You don't have to figure this out alone."

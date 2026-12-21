@@ -3,38 +3,60 @@
 
 <section class="hero">
   <p class="eyebrow">{{ $h.hero.eyebrow }}</p>
-  <h1>{{ $h.hero.heading }}</h1>
-  {{ with $h.hero.paragraphs }}{{ $last := sub (len .) 1 }}{{ range $i, $p := . }}<p class="tagline{{ if and (eq $i $last) (gt $last 0) }} tagline-invite{{ end }}">{{ $p }}</p>{{ end }}{{ else }}<p class="tagline">{{ $h.hero.text }}</p>{{ end }}
-  <div class="cta">
-    {{ with site.Params.petitionURL }}<a class="btn" href="{{ . }}" target="_blank" rel="noopener">{{ site.Params.petitionLabel }} →</a>{{ end }}
-    {{ if or site.Params.surveyURL hugo.IsServer }}<a class="btn btn-outline" href="{{ site.Params.surveyURL | default "#" }}"{{ if site.Params.surveyURL }} target="_blank" rel="noopener"{{ end }}>{{ site.Params.surveyLabel }} →</a>{{ end }}
-    <a class="{{ if site.Params.petitionURL }}btn btn-outline{{ else }}btn{{ end }}" href="{{ partial "signup-url.html" . }}" {{ if not site.Params.signupEndpoint }}target="_blank" rel="noopener"{{ end }}>{{ site.Params.signupLabel }} →</a>
-    {{ with and site.Params.memberInvites $h.hero.secondary_url }}<a class="btn btn-outline" href="{{ if eq . "updates" }}{{ partial "updates-url.html" $ }}{{ else }}{{ . }}{{ end }}">{{ $h.hero.secondary_label }}</a>{{ end }}
-  </div>
+  <h1>{{ $h.hero.heading | safeHTML }}</h1>
+  {{ $last := sub (len $h.hero.paragraphs) 1 }}{{ range $i, $p := $h.hero.paragraphs }}<p class="tagline{{ if and (eq $i $last) (gt $last 0) }} tagline-invite{{ end }}">{{ $p }}</p>{{ end }}
+  {{ partial "sign-or-survey.html" . }}
 </section>
 
-<section class="band band-tint">
-  <div class="split">
-    {{ $count := 0 }}
-    {{ with hugo.Data.fournorms }}{{ $fn := . }}{{ range $h.stat.count_fields }}{{ $count = add $count (index $fn . | default 0) }}{{ end }}{{ end }}
-    <div class="stat">
-      {{ if ge $count ($h.stat.minimum | default 0) }}{{ if gt $count 0 }}
-      <span class="stat-number">{{ lang.FormatNumber 0 $count }}</span>
-      <span class="stat-label">{{ $h.stat.label }}</span>
-      {{ else }}
-      <span class="stat-number">{{ $h.stat.fallback_number }}</span>
-      <span class="stat-label">{{ $h.stat.fallback_label }}</span>
-      {{ end }}{{ else }}
-      <span class="stat-number">{{ $h.stat.fallback_number }}</span>
-      <span class="stat-label">{{ $h.stat.fallback_label }}</span>
-      {{ end }}
+<div id="happening">
+{{ range $i, $s := hugo.Data.momentum }}
+<section id="{{ $s.id }}" class="section">
+  <h2>{{ $s.heading }}</h2>
+  {{ with $s.intro }}<p>{{ . }}</p>{{ end }}
+  <div class="grid">
+    {{ range $s.items }}
+    <div class="box{{ if eq $i 0 }} box-accent{{ else }} box-tint{{ end }} news">
+      <span class="tag">{{ .date }}</span>
+      <h3>{{ .title }}</h3>
+      <p>{{ .text }}</p>
+      {{ if .sources }}<p class="news-source">{{ .sources_label }}: {{ range $n, $src := .sources }}{{ if $n }}, {{ end }}<a href="{{ $src.url }}" target="_blank" rel="noopener">{{ $src.name }}</a>{{ end }}</p>
+      {{ else }}<p class="news-source">Source: <a href="{{ .url }}" target="_blank" rel="noopener">{{ .source }}</a>{{ if .url2 }}, <a href="{{ .url2 }}" target="_blank" rel="noopener">{{ .source2 }}</a>{{ end }}</p>{{ end }}
     </div>
-    <blockquote class="pull">
-      {{ $h.quote.text }}
-      {{ with $h.quote.attribution }}<cite>{{ . }}</cite>{{ end }}
-    </blockquote>
+    {{ end }}
   </div>
 </section>
+{{ end }}
+</div>
+
+<section id="goals" class="section">
+  <h2>{{ $h.goals.heading }}</h2>
+  {{ with $h.goals.intro }}<p>{{ . }}</p>{{ end }}
+  <details class="asks"{{ if $h.goals.show_status }} open{{ end }}>
+    <summary>{{ $h.goals.schools_heading }}</summary>
+    {{ if $h.goals.show_status }}<ul class="status-key" aria-label="Key">
+      {{ range $k := slice "done" "progress" "todo" }}<li><span class="dot dot-{{ $k }}" aria-hidden="true"></span>{{ index $h.goals.statuses $k }}</li>{{ end }}
+    </ul>{{ end }}
+    <div class="grid grid-1">
+      {{ range $h.goals.asks }}
+      <div class="box box-row">
+        <div class="box-head"><h3>{{ .title }}</h3></div>
+        <div class="box-body">{{ if $h.goals.show_status }}<ul class="status-list">{{ range .points }}{{ $label := index $h.goals.statuses .status }}<li><span class="dot dot-{{ .status }}" role="img" aria-label="{{ $label }}" title="{{ $label }}"></span><span>{{ .text | markdownify }}{{ with .note }}<span class="status-note">{{ . | markdownify }}</span>{{ end }}</span></li>{{ end }}</ul>
+        {{- else }}<ul>{{ range .points }}<li>{{ .text | markdownify }}</li>{{ end }}</ul>{{ end }}</div>
+      </div>
+      {{ end }}
+    </div>
+    {{ if $h.goals.show_status }}<p class="muted small">{{ $h.goals.status_note | markdownify }}</p>{{ end }}
+    {{ with $h.goals.schools_credit }}<p class="muted small">{{ . | markdownify }}</p>{{ end }}
+  </details>
+  {{ partial "sign-or-survey.html" . }}
+</section>
+
+{{ with $h.field_photo }}{{ if .image }}
+<figure class="banner">
+  <img src="{{ .image | relURL }}" alt="{{ .alt }}" width="1500" height="1125"{{ with .focus }} style="object-position: {{ . | safeCSS }}"{{ end }} loading="lazy">
+  {{ with .credit }}<figcaption>{{ . | safeHTML }}</figcaption>{{ end }}
+</figure>
+{{ end }}{{ end }}
 
 {{ with $h.team }}{{ if .show }}
 <section id="who-we-are" class="section">
@@ -52,64 +74,48 @@
 </section>
 {{ end }}{{ end }}
 
-{{ with $h.field_photo }}{{ if .image }}
-<figure class="banner">
-  <img src="{{ .image | relURL }}" alt="{{ .alt }}" width="1500" height="1125"{{ with .focus }} style="object-position: {{ . | safeCSS }}"{{ end }} loading="lazy">
-  {{ with .credit }}<figcaption>{{ . | safeHTML }}</figcaption>{{ end }}
-</figure>
-{{ end }}{{ end }}
+<section class="band band-tint">
+  <div class="split">
+    {{ $count := 0 }}
+    {{ with hugo.Data.fournorms }}{{ $fn := . }}{{ range $h.stat.count_fields }}{{ $count = add $count (index $fn . | default 0) }}{{ end }}{{ end }}
+    <div class="stat">
+      {{ if and (gt $count 0) (ge $count ($h.stat.minimum | default 0)) }}
+      <span class="stat-number">{{ lang.FormatNumber 0 $count }}</span>
+      <span class="stat-label">{{ $h.stat.label }}</span>
+      {{ else }}
+      <span class="stat-number">{{ $h.stat.fallback_number }}</span>
+      <span class="stat-label">{{ $h.stat.fallback_label }}</span>
+      {{ end }}
+    </div>
+    <blockquote class="pull">
+      {{ $h.quote.text }}
+      {{ with $h.quote.attribution }}<cite>{{ . }}</cite>{{ end }}
+    </blockquote>
+  </div>
+</section>
 
-<section id="goals" class="section">
-  <h2>{{ $h.goals.heading }}</h2>
-  {{ with $h.goals.intro }}<p>{{ . }}</p>{{ end }}
-  {{ with $h.goals.asks }}
-  <h3 class="learn-heading">{{ $h.goals.schools_heading }}</h3>
-  <div class="grid grid-1">
-    {{ range $a := . }}
-    <div class="box box-row">
-      <div class="box-head"><h3>{{ $a.title }}</h3></div>
-      <div class="box-body"><ul>{{ range $a.points }}<li>{{ . | markdownify }}</li>{{ end }}</ul></div>
-    </div>
-    {{ end }}
-  </div>
-  {{ with $h.goals.schools_credit }}<p class="muted small">{{ . | markdownify }}</p>{{ end }}
-  {{ with site.Params.petitionURL }}<div class="cta"><a class="btn" href="{{ . }}" target="_blank" rel="noopener">{{ site.Params.petitionLabel }} →</a></div>{{ end }}
-  {{ end }}
-  {{ with $h.goals.cards }}
-  <h3 class="learn-heading">{{ $h.goals.community_heading }}</h3>
-  <div class="cards">
-    {{ range . }}
-    <div class="card">
-      <h3>{{ .title }}</h3>
-      <p>{{ .text }}</p>
-    </div>
-    {{ end }}
-  </div>
-  {{ end }}
-  {{ with $h.learn }}
-  <h3 class="learn-heading">{{ .heading }}</h3>
+{{ with $h.learn }}
+<section id="why" class="section">
+  <h2>{{ .heading }}</h2>
   <div class="learn">
     {{ range .cards }}
     {{ $url := "" }}{{ with site.GetPage .page }}{{ $url = .RelPermalink }}{{ end }}
     <a class="card learn-card" href="{{ $url }}">
-      <span class="box-eyebrow">{{ .eyebrow }}</span>
+      {{ with .eyebrow }}<span class="box-eyebrow">{{ . }}</span>{{ end }}
       <h3>{{ .title }}</h3>
       <p>{{ .text }}</p>
       <span class="learn-link">{{ .label }} →</span>
     </a>
     {{ end }}
   </div>
-  {{ end }}
 </section>
+{{ end }}
 
 <section class="band band-accent closing">
   <h2>{{ $h.closing.heading }}</h2>
   <p>{{ $h.closing.text }}</p>
   <div class="cta">
-    {{ with site.Params.petitionURL }}<a class="btn btn-light" href="{{ . }}" target="_blank" rel="noopener">{{ site.Params.petitionLabel }} →</a>{{ end }}
-    {{ if or site.Params.surveyURL hugo.IsServer }}<a class="btn btn-outline-light" href="{{ site.Params.surveyURL | default "#" }}"{{ if site.Params.surveyURL }} target="_blank" rel="noopener"{{ end }}>{{ site.Params.surveyLabel }} →</a>{{ end }}
-    <a class="{{ if site.Params.petitionURL }}btn btn-outline-light{{ else }}btn btn-light{{ end }}" href="{{ partial "signup-url.html" . }}" {{ if not site.Params.signupEndpoint }}target="_blank" rel="noopener"{{ end }}>{{ site.Params.signupLabel }} →</a>
-    {{ with and site.Params.memberInvites $h.hero.secondary_url }}<a class="btn btn-outline-light" href="{{ if eq . "updates" }}{{ partial "updates-url.html" $ }}{{ else }}{{ . }}{{ end }}">{{ $h.hero.secondary_label }}</a>{{ end }}
+    <a class="btn btn-light" href="{{ partial "signup-url.html" . }}" {{ if not site.Params.signupEndpoint }}target="_blank" rel="noopener"{{ end }}>{{ site.Params.signupLabel }} →</a>
   </div>
 </section>
 

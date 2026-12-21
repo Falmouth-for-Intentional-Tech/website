@@ -1,7 +1,7 @@
 ---
-title: The Evidence
+title: Why It Matters
 description: The research on screens in the classroom, and what other school districts are doing about it.
-eyebrow: "Why it matters"
+eyebrow: "The evidence"
 lede: "The research and real-world examples behind [what we're asking Falmouth schools for](/#goals)."
 ---
 
@@ -69,8 +69,8 @@ Students in online sections did substantially worse than students in the same co
 ### The bigger picture
 
 {{< grid >}}
-{{< box class="tint" eyebrow="Massachusetts" title="Phone-free schools are close" >}}
-The state Senate (38–2, July 2025) and House (129–25, April 2026) have both passed bills requiring bell-to-bell, phone-free schools. The two versions differ, and since May 2026 the final bill has been in a conference committee ([S.2581](https://malegislature.gov/Bills/194/S2581); [Turning Life On's update](https://www.fournorms.com/organizations/turning-life-on/library/tlo-where-massachusetts-stands-phone-free-schools-and-social-media)).
+{{< box class="tint" eyebrow="Massachusetts" title="Phone-free schools are now the law" >}}
+On December 17, 2026, Governor Healey signed a law banning student phone use during the school day in public schools statewide ([WHDH](https://whdh.com/news/healey-signs-bill-banning-cell-phones-in-mass-schools/)). Districts have until September 1, 2027 to put policies in place ([Fall River Reporter](https://fallriverreporter.com/massachusetts-lawmakers-pass-compromise-school-cellphone-ban-social-media-ban-for-certain-minors/)).
 {{< /box >}}
 {{< box class="tint" eyebrow="Nationwide" title="Big districts are pausing AI" >}}
 New York City and Los Angeles have paused student use of AI ([K-12 Dive](https://www.k12dive.com/news/a-summer-of-ai-bans-in-schools/829862/)). Turning Life On is asking for the same pause in every Massachusetts school, and has a [petition](https://www.fournorms.com/campaigns/massachusetts-hq-pause-ai-in-all-massachusetts-schools) you can sign.
@@ -96,6 +96,6 @@ Parents organized by Schools Beyond Screens are [petitioning the Boston School C
 
 For more research and resources, see Turning Life On's [Learn page](https://www.turninglifeon.org/learn.html).
 
-<p class="next"><a href="{{< relref "classroom-tech.md" >}}">← Back to Classroom Tech</a></p>
+<p class="next"><a href="{{< relref "classroom-tech.md" >}}">Classroom tech in Falmouth: our questions for the district →</a></p>
 
 <p class="note">Have a good source we should add? Email us at {{< email >}}.</p>

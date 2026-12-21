@@ -1,0 +1,3 @@
+{{- /* Petition button with the survey as the easier first step. Links are in hugo.toml. */ -}}
+{{ with site.Params.petitionURL }}<div class="cta"><a class="btn" href="{{ . }}" target="_blank" rel="noopener">{{ site.Params.petitionLabel }} →</a></div>{{ end }}
+{{ with site.Params.surveyURL }}<p class="not-ready">Not ready to sign? <a href="{{ . }}" target="_blank" rel="noopener">Take our short, anonymous survey →</a></p>{{ end }}

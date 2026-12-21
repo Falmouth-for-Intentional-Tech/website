@@ -1,0 +1,74 @@
+# "What's happening" sections on the home page: Falmouth, then Massachusetts, then nationwide.
+# Every item needs a source people can open. date: shown as a small label.  source2/url2: optional second source; or use a sources: list.
+- id: falmouth
+  heading: "What Falmouth is doing"
+  intro: "Falmouth Public Schools have already taken real steps. Thank you to the teachers and administrators behind them."
+  items:
+    - date: "Now"
+      title: "Phones away, bell to bell"
+      text: "In grades K–8, phones and smartwatches are not permitted from bell to bell. At Falmouth High, phones are off and put away in every class."
+      sources_label: "2026–27 handbooks"
+      sources:   # all linked from https://www.falmouth.k12.ma.us/district/district_information/student_handbooks
+        - {name: "Elementary", url: "https://docs.google.com/document/d/1eHv7K1IVXXcIQHT9qfqAo0CxoiDxFHfz/edit"}
+        - {name: "Morse Pond", url: "https://docs.google.com/document/d/1zGydhjBdpSRy7g3G4Bj_dRlS70FeZBuj/edit"}
+        - {name: "Lawrence", url: "https://docs.google.com/document/d/1Nh5qDUS105cERyJ7BI6tf3zdoX21knvw/edit"}
+        - {name: "Falmouth High", url: "https://docs.google.com/document/d/1YZGNgmr00Z5pa-eL5vdPgZMlmf5V4rmA/edit"}
+    - date: "2023"
+      title: "Fewer Chromebooks going home"
+      text: "The district ended daily Chromebook trips home for kindergartners. In grades 1 and 2, they go home only for a purposeful assignment."
+      source: "The Falmouth Enterprise"
+      url: "https://www.capenews.net/falmouth/news/falmouth-schools-update-chromebook-policies-still-no-screen-time-reports/article_132537a4-7b49-5202-80d7-2bb2cbea127a.html"
+    - date: "Now"
+      title: "Setting rules on AI"
+      text: "Falmouth High students need a teacher's permission to use AI tools. District leaders have also briefed the School Committee on state guidelines for AI in the classroom."
+      source: "Falmouth High School Handbook, 2026–27"
+      url: "https://docs.google.com/document/d/1YZGNgmr00Z5pa-eL5vdPgZMlmf5V4rmA/edit"
+      source2: "The Falmouth Enterprise, 2025"
+      url2: "https://www.capenews.net/falmouth/news/a-new-school-year-begins/article_e4df8dab-a18f-47db-aa1f-ad93d7239684.html"
+
+- id: massachusetts
+  heading: "What Massachusetts is doing"
+  items:
+    - date: "December 2026"
+      title: "Phone-free schools are now the law"
+      text: "Governor Healey signed a statewide ban on student phone use during the school day. Districts have until September 2027 to put a policy in place."
+      source: "WHDH"
+      url: "https://whdh.com/news/healey-signs-bill-banning-cell-phones-in-mass-schools/"
+      source2: "Fall River Reporter"
+      url2: "https://fallriverreporter.com/massachusetts-lawmakers-pass-compromise-school-cellphone-ban-social-media-ban-for-certain-minors/"
+    - date: "December 2026"
+      title: "Teachers are calling for an AI pause"
+      text: "The Massachusetts Teachers Association, which represents about 117,000 educators, called for a one-year pause on AI tools that students use in public schools."
+      source: "Boston.com"
+      url: "https://www.boston.com/news/local-news/2026/12/08/mass-teachers-association-calls-for-ai-moratorium-in-schools/"
+    - date: "December 2026"
+      title: "Boston is switching off AI search features"
+      text: "Boston Public Schools moved to block Google's AI summaries and AI mode on student accounts."
+      source: "The Boston Globe"
+      url: "https://bostonglobe.com/2026/12/15/metro/boston-public-schools-ai-tools-shut-off"
+    - date: "In place"
+      title: "Cambridge has limits by grade"
+      text: "Students in PreK–2 generally don't have their own screen-based devices, and access is limited in grades 3–5."
+      source: "Cambridge Public Schools"
+      url: "https://www.cpsd.us/administration/information-communication-technology-services/healthy-habits-and-tech-limits"
+
+- id: nationwide
+  heading: "What's happening nationwide"
+  items:
+    - date: "43 states"
+      title: "Laws on phones in school"
+      text: "Forty-three other states, Washington, D.C., and Puerto Rico had already passed laws on student phone use when Massachusetts acted."
+      source: "Fall River Reporter, citing the National Conference of State Legislatures"
+      url: "https://fallriverreporter.com/massachusetts-lawmakers-pass-compromise-school-cellphone-ban-social-media-ban-for-certain-minors/"
+    - date: "6 states in 2026"
+      title: "Laws on classroom screen time"
+      text: "Six states, including Iowa, Utah and Tennessee, passed laws on screen time in schools this year."
+      source: "Whiteboard Advisors"
+      url: "https://whiteboardadvisors.com/screen-time-legislation-is-moving-fast-heres-whats-actually-enacted/"
+    - date: "2026–27"
+      title: "The two largest districts paused student AI"
+      text: "Los Angeles paused AI tools for all students, and New York City paused them for elementary and middle school. Los Angeles also set screen time limits by grade."
+      source: "K-12 Dive"
+      url: "https://www.k12dive.com/news/a-summer-of-ai-bans-in-schools/829862/"
+      source2: "Whiteboard Advisors"
+      url2: "https://whiteboardadvisors.com/screen-time-legislation-is-moving-fast-heres-whats-actually-enacted/"

@@ -1,7 +1,7 @@
 # "What's happening" sections on the home page: Falmouth, then Massachusetts, then nationwide.
 # Every item needs a source people can open. date: shown as a small label.  source2/url2: optional second source; or use a sources: list.
 - id: falmouth
-  heading: "What Falmouth is doing"
+  heading: "Recent wins in Falmouth"
   intro: "Falmouth Public Schools have already taken real steps. Thank you to the teachers and administrators behind them."
   items:
     - date: "Now"

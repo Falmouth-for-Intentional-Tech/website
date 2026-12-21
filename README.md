@@ -17,7 +17,7 @@ Almost everything is in **`hugo.toml`**:
 
 **Home page text** (hero, stat, quote, Who we are, Our Goals, closing) is in **`data/home.yaml`**. The home page is one long page with `#who-we-are` and `#goals` sections. The teen survey numbers on the Evidence page are in **`data/teens.yaml`**.
 
-Other pages (Classroom Tech, Events, Resources, Get Involved) live in `content/*.md` as plain Markdown. Colours are at the top of `static/css/style.css`.
+Other pages (Classroom Tech, Resources, Get Involved) live in `content/*.md` as plain Markdown. Colours are at the top of `static/css/style.css`.
 
 Shortcodes you can drop into any page:
 - `{{< join >}}`: Join and petition buttons
@@ -64,4 +64,4 @@ hugo server        # then open http://localhost:1313
 
 ## Adding an event
 
-Edit `content/events.md`. Put the newest event at the top.
+Add events to `data/events.yaml`; they show on the Get Involved page and drop off after their date.

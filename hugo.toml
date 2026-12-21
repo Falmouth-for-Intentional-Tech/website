@@ -53,7 +53,7 @@ enableRobotsTXT = true
   #  All Join buttons go to groupURL + "#register" (the sign-up form on that page).
   #  "Just send me updates" goes to groupURL + "#email-signup" (email-only list, same Four Norms group).
   #  Four Norms provides embeddable widgets for Actions (petitions/pledges) and Events;
-  #  these appear directly on the Get Involved and Events pages. The sign-up form itself
+  #  these appear directly on the Get Involved page. The sign-up form itself
   #  has no embed, so Join buttons open the group page's form.
   # ----------------------------------------------------------
   [params.fournorms]
@@ -100,10 +100,6 @@ enableRobotsTXT = true
     name = "Why It Matters"
     pageRef = "/evidence"
     weight = 5
-  [[menus.main]]
-    name = "Events"
-    pageRef = "/events"
-    weight = 6
   [[menus.main]]
     name = "Who We Are"
     pageRef = "/who-we-are"

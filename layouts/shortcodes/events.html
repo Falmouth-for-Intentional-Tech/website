@@ -1,0 +1,14 @@
+{{- /* Usage: {{< events >}}  Lists upcoming events from data/events.yaml; past ones are left out. */ -}}
+{{ $today := now.Format "2006-01-02" }}
+{{ $up := where (sort (hugo.Data.events | default slice) "date") "date" "ge" $today }}
+{{ range $up }}
+<div class="box box-accent event">
+  <span class="tag">{{ time.Format "Monday, January 2" .date }}</span>
+  <h3>{{ .title }}</h3>
+  <p><strong>{{ .time }}</strong><br>{{ .place }}{{ with .address }}<br>{{ . }}{{ end }}</p>
+  {{ with .note }}<p>{{ . }}</p>{{ end }}
+  {{ if .url }}<p><a href="{{ .url }}" target="_blank" rel="noopener">{{ .url_label | default "See details" }} →</a></p>{{ end }}
+</div>
+{{ else }}
+<p>We're planning our next meetings and events now.</p>
+{{ end }}

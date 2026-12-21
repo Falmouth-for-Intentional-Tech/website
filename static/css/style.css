@@ -369,3 +369,7 @@ section[id] { scroll-margin-top: 1rem; }
 .status-list li { display: flex; gap: .65rem; margin-bottom: .6rem; }
 .status-list .dot { margin-top: .42rem; }
 .status-note { display: block; font-size: .88rem; color: var(--muted); }
+
+/* Get Involved: events */
+.event { max-width: 640px; margin: 1rem 0 1.2rem; }
+.event h3 { margin-top: .4rem; }

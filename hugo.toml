@@ -84,17 +84,11 @@ enableRobotsTXT = true
 # ------------------------------------------------------------
 [menus]
   [[menus.main]]
-    name = "About"
+    name = "What's Happening"
     pageRef = "/"
     weight = 1
     [menus.main.params]
-      anchor = "top"      # top of the home page (banner and intro)
-  [[menus.main]]
-    name = "What's Happening"
-    pageRef = "/"
-    weight = 3
-    [menus.main.params]
-      anchor = "happening"
+      anchor = "top"      # top of the home page: the opening, then what's happening
   # Classroom Tech is out of the menu in this version; Why It Matters links to it.
   [[menus.main]]
     name = "Why It Matters"

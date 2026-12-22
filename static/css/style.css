@@ -368,7 +368,7 @@ section[id] { scroll-margin-top: 1rem; }
 .ask-body { padding: 0 1.2rem 1rem; }
 .ask-body ul { margin: 0; padding-left: 1.2rem; }
 .ask-body li + li { margin-top: .4rem; }
-.hero h1 { text-wrap: balance; max-width: none; font-size: clamp(2.1rem, 4.6vw, 2.65rem); }
+.hero h1 { text-wrap: balance; max-width: none; font-size: clamp(2.1rem, 4.6vw, 2.5rem); }
 
 /* Home page: status dots on what we're asking for (only when show_status is true in data/home.yaml) */
 .dot { flex: none; display: inline-block; width: .8rem; height: .8rem; border-radius: 50%; border: 2px solid; }

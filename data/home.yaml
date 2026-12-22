@@ -20,7 +20,7 @@ field_photo:
 
 hero:
   eyebrow: "Room to grow up"
-  heading: "Schools are rethinking screens. <br>Let's help Falmouth take the next step."   # <br> starts a new line
+  heading: "Schools are rethinking screens. <br>Let's help Falmouth keep moving forward."   # <br> starts a new line
   # Opening paragraphs under the heading (one per entry). The last one is shown in red as an invitation.
   paragraphs:
     - >-
